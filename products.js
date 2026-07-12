@@ -218,6 +218,7 @@ window.DISTRIFEL_PRODUCTS = [
     "category": "gas",
     "type": "regulador",
     "brand": "salustri",
+    "iva": 10.5,
     "searchName": "reguladores gas natural",
     "image": "imagenes-productos/producto-15.jpg",
     "variants": [

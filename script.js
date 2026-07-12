@@ -3025,6 +3025,7 @@ function renderProducts() {
                         ? '<span class="price-no-stock">Sin stock</span>'
                         : `${showDesde ? '<span class="price-from">desde</span>' : ''}<span class="price-value" data-raw-price="${firstPrice}">${formatPrice(getDisplayPrice(firstPrice))}</span>`
                     }
+                    ${p.iva && p.iva !== 21 ? `<span class="card-iva-badge">IVA ${p.iva}%</span>` : ''}
                 </div>
             </div>
         `;
@@ -3768,6 +3769,7 @@ function updateCartUI() {
                         <div class="cart-item-name-row">
                             <span class="cart-item-name">${escapeHtml(item.name)}</span>
                             ${item.variant ? `<span class="cart-item-variant">${escapeHtml(item.variant)}</span>` : ''}
+                            ${item.ivaRate !== 21 ? `<span class="cart-iva-badge">IVA ${item.ivaRate}%</span>` : ''}
                         </div>
                         <div class="cart-item-controls">
                             <button class="cart-qty-btn" data-action="dec" data-id="${escapeHtml(item.id)}" aria-label="Reducir">−</button>

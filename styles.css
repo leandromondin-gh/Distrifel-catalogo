@@ -3766,6 +3766,19 @@ body.past-hero .catalog-section {
     letter-spacing: -0.02em;
 }
 
+.card-iva-badge {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 2px 8px;
+    background: #fef08a;
+    border: 1px solid #eab308;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #78500a;
+    letter-spacing: 0.02em;
+}
+
 
 /* ========================================
    CARD ACTION PANEL (grid view — column layout)
@@ -4631,6 +4644,18 @@ body.past-hero .catalog-section {
     font-weight: 600;
     color: var(--color-secondary-dark);
     background: rgba(74,159,142,0.12);
+    padding: 2px 6px;
+    border-radius: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.cart-iva-badge {
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #78500a;
+    background: #fef08a;
+    border: 1px solid #eab308;
     padding: 2px 6px;
     border-radius: 4px;
     white-space: nowrap;
