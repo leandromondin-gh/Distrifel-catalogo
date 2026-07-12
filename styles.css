@@ -5973,118 +5973,107 @@ body[data-mode="corredor"] .nav-corredor svg {
 }
 
 /* Fila colapsable de controles */
-.margin-controls-row {
-    overflow: hidden;
-    max-height: 0;
-    transition: max-height 0.28s ease, padding 0.28s ease, opacity 0.2s ease;
-    opacity: 0;
-    padding: 0 4px;
-}
-
-.margin-controls-row.is-open {
-    max-height: 56px;
-    opacity: 1;
-    padding: 8px 4px 2px;
-    border-top: 1px solid #f3f4f6;
-    margin-top: 8px;
-}
-
-.margin-controls-inner {
+.margin-inline-wrap {
     display: flex;
     align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-
-.margin-controls-label {
-    font-size: 0.73rem;
-    font-weight: 600;
-    color: #6b7280;
-    white-space: nowrap;
-    flex-shrink: 0;
-}
-
-.margin-presets {
-    display: flex;
-    gap: 4px;
-    flex-wrap: nowrap;
-}
-
-.margin-btn {
-    padding: 4px 11px;
-    border-radius: 20px;
+    gap: 6px;
     border: 1.5px solid #d1d5db;
+    border-radius: 20px;
     background: #fff;
-    font-size: 0.74rem;
-    font-weight: 600;
-    color: #6b7280;
-    cursor: pointer;
-    transition: all 0.15s;
-    white-space: nowrap;
-    line-height: 1.4;
+    padding: 0 12px 0 10px;
+    height: 34px;
+    width: 210px;
+    flex-shrink: 0;
+    cursor: text;
+    transition: border-color 0.15s, background 0.2s, box-shadow 0.15s;
 }
 
-.margin-btn:hover {
-    border-color: #9ca3af;
-    color: #374151;
-    background: #f9fafb;
+.margin-inline-wrap:focus-within {
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 3px rgba(245,158,11,0.12);
 }
 
-.margin-btn.is-active {
+.margin-inline-wrap.is-applied {
     background: #f59e0b;
     border-color: #f59e0b;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.margin-inline-pct {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #6b7280;
+    flex-shrink: 0;
+    transition: color 0.2s;
+    user-select: none;
+}
+
+.margin-inline-wrap.is-applied .margin-inline-pct {
     color: #fff;
 }
 
-.margin-custom-wrap {
-    display: flex;
-    align-items: center;
-    border: 1.5px solid #d1d5db;
-    border-radius: 20px;
-    overflow: hidden;
-    background: #fff;
-    height: 28px;
-    flex-shrink: 0;
-}
-
-.margin-custom-wrap::after {
-    content: '%';
-    font-size: 0.74rem;
-    color: #9ca3af;
-    padding-right: 10px;
-    font-weight: 600;
-}
-
-.margin-custom-input {
-    width: 50px;
+.margin-inline-input {
+    width: 160px;
     border: none;
     outline: none;
-    font-size: 0.74rem;
-    font-weight: 600;
+    font-size: 0.8rem;
+    font-weight: 500;
     color: #374151;
-    padding: 0 2px 0 10px;
     background: transparent;
+    text-align: center;
     -moz-appearance: textfield;
+    transition: color 0.2s, font-weight 0.1s;
 }
 
-.margin-custom-input::-webkit-inner-spin-button,
-.margin-custom-input::-webkit-outer-spin-button {
+.margin-inline-wrap.is-applied .margin-inline-input {
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-align: center;
+    width: 100%;
+}
+
+.margin-inline-input::placeholder {
+    font-weight: 400;
+    color: #9ca3af;
+}
+
+.margin-inline-wrap.is-applied .margin-inline-input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+.margin-inline-input::-webkit-inner-spin-button,
+.margin-inline-input::-webkit-outer-spin-button {
     -webkit-appearance: none;
+}
+
+.margin-clear-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.85);
+    font-size: 1.1rem;
+    line-height: 1;
+    padding: 0 0 0 2px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: color 0.15s;
+}
+
+.margin-clear-btn:hover {
+    color: #fff;
+}
+
+.margin-inline-wrap.is-applied .margin-clear-btn {
+    display: block;
 }
 
 /* Mobile */
 @media (max-width: 639px) {
-    .margin-controls-label {
-        display: none;
-    }
-
-    .margin-btn {
-        padding: 4px 8px;
-        font-size: 0.7rem;
-    }
-
-    .margin-custom-input {
-        width: 38px;
+    .margin-inline-input {
+        width: 110px;
+        font-size: 0.75rem;
     }
 
     .margin-toggle-pill span {
