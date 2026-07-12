@@ -1,0 +1,24 @@
+script.js
+  s_a5d95464523b31::t_d6761c3a9c2c67 4040-4043
+  s_a5d95464523b31::t_0d7648a459b5f5 3986,3997-4001,4003-4006,4019,4024,4031-4033,4044,4049
+styles.css
+  s_a5d95464523b31::t_a2f8a62833e7eb 6003-6020
+index.html
+  s_a5d95464523b31::t_f59435795a6930 406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.12",
+  "base_commit_sha": "36939b9973e3af95f96dd3593f05c4361de9a1cc",
+  "prompts": {},
+  "sessions": {
+    "s_a5d95464523b31": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9621d220-75ca-4a58-b69b-76112adfddec",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "leandromondin-gh <mondin.leandro@gmail.com>"
+    }
+  }
+}
