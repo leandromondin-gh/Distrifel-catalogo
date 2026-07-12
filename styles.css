@@ -6000,6 +6000,24 @@ body[data-mode="corredor"] .nav-corredor svg {
     cursor: pointer;
 }
 
+.margin-inline-wrap.is-error {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239,68,68,0.12);
+}
+
+.margin-error {
+    display: none;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #ef4444;
+    white-space: nowrap;
+    animation: fadeInUp 0.15s ease;
+}
+
+.margin-error.is-visible {
+    display: block;
+}
+
 .margin-inline-pct {
     font-size: 0.85rem;
     font-weight: 700;

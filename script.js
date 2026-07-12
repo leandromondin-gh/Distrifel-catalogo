@@ -3983,6 +3983,7 @@ function formatTimestamp() {
     const input     = document.getElementById('marginCustomInput');
     const wrap      = input ? input.closest('.margin-inline-wrap') : null;
     const clearBtn  = document.getElementById('marginClearBtn');
+    const errorMsg  = document.getElementById('marginError');
     if (!input || !wrap) return;
 
     let appliedPct = 0;
@@ -3993,8 +3994,16 @@ function formatTimestamp() {
         refreshAllPrices();
     }
 
+    function setError(show) {
+        wrap.classList.toggle('is-error', show);
+        errorMsg?.classList.toggle('is-visible', show);
+    }
+
     function commitValue() {
-        const val = Math.max(0, Math.min(500, parseInt(input.value) || 0));
+        const raw = parseInt(input.value) || 0;
+        if (raw > 100) { setError(true); return; }
+        setError(false);
+        const val = Math.max(0, raw);
         applyMargin(val);
         if (val > 0) {
             wrap.classList.add('is-applied');
@@ -4007,32 +4016,37 @@ function formatTimestamp() {
 
     function startEdit() {
         wrap.classList.remove('is-applied');
-        const current = appliedPct > 0 ? String(appliedPct) : '';
-        input.value = current;
+        input.value = appliedPct > 0 ? String(appliedPct) : '';
         input.focus();
         input.select();
     }
 
-    wrap.addEventListener('click', (e) => {
+    wrap.addEventListener('click', () => {
         if (wrap.classList.contains('is-applied')) startEdit();
     });
 
     input.addEventListener('input', () => {
         input.value = input.value.replace(/[^\d]/g, '');
         wrap.classList.remove('is-applied');
-        const val = Math.max(0, Math.min(500, parseInt(input.value) || 0));
+        const val = parseInt(input.value) || 0;
+        if (val > 100) { setError(true); return; }
+        setError(false);
         applyMargin(val);
     });
 
     input.addEventListener('blur', commitValue);
 
     input.addEventListener('keydown', e => {
-        if (e.key === 'Enter') input.blur();
-        if (e.key === 'Escape') { applyMargin(0); input.value = ''; input.blur(); }
+        if (e.key === 'Enter') {
+            if ((parseInt(input.value) || 0) > 100) { setError(true); return; }
+            input.blur();
+        }
+        if (e.key === 'Escape') { setError(false); applyMargin(0); input.value = ''; input.blur(); }
     });
 
     clearBtn?.addEventListener('click', (e) => {
         e.stopPropagation();
+        setError(false);
         applyMargin(0);
         input.value = '';
         wrap.classList.remove('is-applied');
