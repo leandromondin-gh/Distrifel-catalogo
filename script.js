@@ -251,7 +251,7 @@ async function generatePDF() {
         const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
         const W = 210, H = 297;
         const M = 12;
-        const HEADER_H = 26;
+        const HEADER_H = 20;
         const FOOTER_H = 18;
         const CONTENT_TOP = HEADER_H + 4;
         const CONTENT_BOT = H - FOOTER_H;
@@ -273,6 +273,7 @@ async function generatePDF() {
         const TBL_X2_REL  = DIV_X2_REL + 3;               // 44 mm desde inicio de col
         const TABLE_W2    = COL_W2 - TBL_X2_REL;          // ~46 mm
         const VAR_ROW2    = 7;                              // alto fila variante (era 9)
+        const DESC_W2_COL = TABLE_W2 - 19;                 // ancho columna descripción (~27mm)
 
         // Colores
         const NAVY      = [17, 24, 39];
@@ -293,9 +294,17 @@ async function generatePDF() {
             return Math.max(IMG_SIZE + 16, 19 + displayRows * VAR_ROW + 6);
         }
 
+        function variantRowH(v) {
+            doc.setFont('helvetica', 'normal');
+            doc.setFontSize(9.5);
+            const lines = doc.splitTextToSize(v.desc || '-', DESC_W2_COL);
+            return lines.length >= 2 ? VAR_ROW2 * 2 : VAR_ROW2;
+        }
+
         function calcRowH2(p) {
             const variants = p.variants || [];
-            return Math.max(IMG2 + 18, 23 + variants.length * VAR_ROW2 + 6);
+            const totalVarH = variants.reduce((sum, v) => sum + variantRowH(v), 0);
+            return Math.max(IMG2 + 21, 26 + totalVarH + 6);
         }
 
         // Páginas por tipo — el contenido arranca en pág 3 (portada=1, índice=2)
@@ -333,31 +342,31 @@ async function generatePDF() {
             // Logo blanco directo sobre fondo dark
             if (PDF_LOGO_B64) {
                 try {
-                    doc.addImage(PDF_LOGO_B64, 'PNG', M, 8, 44, 10.4);
+                    doc.addImage(PDF_LOGO_B64, 'PNG', M, 5, 38, 9);
                 } catch (_e) {
                     doc.setFont('helvetica', 'bold');
-                    doc.setFontSize(18);
+                    doc.setFontSize(16);
                     doc.setTextColor(...WHITE);
-                    doc.text('DISTRIFEL', M, 20);
+                    doc.text('DISTRIFEL', M, 14);
                 }
             } else {
                 doc.setFont('helvetica', 'bold');
-                doc.setFontSize(18);
+                doc.setFontSize(16);
                 doc.setTextColor(...WHITE);
-                doc.text('DISTRIFEL', M, 20);
+                doc.text('DISTRIFEL', M, 14);
             }
 
             // Título a la derecha blanco
             doc.setFont('helvetica', 'bold');
-            doc.setFontSize(22);
+            doc.setFontSize(18);
             doc.setTextColor(...WHITE);
-            doc.text('LISTA DE PRECIOS', W - M, 13, { align: 'right' });
+            doc.text('LISTA DE PRECIOS', W - M, 9, { align: 'right' });
 
-            // Una sola línea: "Lista 116 • Actualizada: 29/04/2026"
+            // Una sola línea: "Lista 118 • Actualizada: 01/07/2026"
             doc.setFont('helvetica', 'normal');
-            doc.setFontSize(10);
+            doc.setFontSize(8);
             doc.setTextColor(...TEAL);
-            doc.text('Lista 118  •  Actualizada: 01/07/2026', W - M, 19, { align: 'right' });
+            doc.text('Lista 118  •  Actualizada: 01/07/2026', W - M, 16, { align: 'right' });
 
         }
 
@@ -461,10 +470,10 @@ async function generatePDF() {
         // ── Helper: dibujar separador de tipo ──
         function drawTypeSeparator(label, yPos) {
             doc.setFont('helvetica', 'bold');
-            doc.setFontSize(8.5);
+            doc.setFontSize(11);
             const textW = doc.getTextWidth(label);
             const pillPad = 10;
-            const pillH = 8;
+            const pillH = 10;
             const pillW = textW + pillPad * 2;
             const cx = W / 2;
             const pillX = cx - pillW / 2;
@@ -1040,8 +1049,8 @@ async function generatePDF() {
             // Título
             doc.setFont('helvetica', 'bold');
             doc.setTextColor(...DARK);
-            let titleLines2, titleFontSize = 9;
-            for (const fs of [9, 8, 7]) {
+            let titleLines2, titleFontSize = 11;
+            for (const fs of [11, 10, 9, 8]) {
                 doc.setFontSize(fs);
                 titleLines2 = doc.splitTextToSize(p.title || '', LEFT_W2);
                 titleFontSize = fs;
@@ -1050,7 +1059,7 @@ async function generatePDF() {
             doc.text(titleLines2.slice(0, 2), CX, yPos + 7);
 
             // Imagen
-            const imgY2 = yPos + 14;
+            const imgY2 = yPos + 17;
             doc.setFillColor(248, 250, 252);
             doc.roundedRect(CX, imgY2, IMG2, IMG2, 1.5, 1.5, 'F');
             doc.setDrawColor(220, 226, 232);
@@ -1089,7 +1098,7 @@ async function generatePDF() {
 
             // Header tabla
             const tblX2 = CX + TBL_X2_REL;
-            const TBL_HDR_Y = yPos + 14;   // alineado con el inicio de la imagen
+            const TBL_HDR_Y = yPos + 17;
             doc.setFont('helvetica', 'bold');
             doc.setFontSize(7);
             doc.setTextColor(...TEAL);
@@ -1100,24 +1109,44 @@ async function generatePDF() {
 
             const VAR_START_Y = TBL_HDR_Y + 3;
 
-            // Filas de variantes — columna única (sin sub-cols) para no truncar texto
-            const DESC_W2 = TABLE_W2 - 19;  // ~27mm para descripción, resto para precio
-            variants.forEach((v, vi) => {
-                doc.setFillColor(...(vi % 2 === 0 ? [241, 245, 249] : [255, 255, 255]));
-                doc.rect(tblX2, VAR_START_Y + vi * VAR_ROW2, TABLE_W2, VAR_ROW2, 'F');
-                const vLbl = doc.splitTextToSize(v.desc || '-', DESC_W2)[0] || (v.desc || '-');
+            // Filas de variantes con altura variable según longitud de descripción
+            let varY = VAR_START_Y;
+            variants.forEach((v) => {
                 doc.setFont('helvetica', 'normal');
-                doc.setFontSize(7.5);
+                doc.setFontSize(9.5);
+                const descLines = doc.splitTextToSize(v.desc || '-', DESC_W2_COL);
+                const isTwoLine = descLines.length >= 2;
+                const thisRowH  = isTwoLine ? VAR_ROW2 * 2 : VAR_ROW2;
+
+                doc.setFillColor(...WHITE);
+                doc.rect(tblX2, varY, TABLE_W2, thisRowH, 'F');
+
                 doc.setTextColor(...DARK);
-                doc.text(vLbl, tblX2 + 1, VAR_START_Y + vi * VAR_ROW2 + 4.8);
-                if (v.price === 0) {
-                    doc.setTextColor(...GRAY);
-                    doc.text('Sin stock', tblX2 + TABLE_W2 - 1, VAR_START_Y + vi * VAR_ROW2 + 4.8, { align: 'right' });
+                if (isTwoLine) {
+                    // Descripción en 2 líneas, precio debajo
+                    doc.text(descLines[0], tblX2 + 1, varY + 4.8);
+                    doc.text(descLines[1], tblX2 + 1, varY + 4.8 + VAR_ROW2);
+                    if (v.price === 0) {
+                        doc.setTextColor(...GRAY);
+                        doc.text('Sin stock', tblX2 + TABLE_W2 - 1, varY + 4.8 + VAR_ROW2, { align: 'right' });
+                    } else {
+                        doc.setFont('helvetica', 'bold');
+                        doc.setTextColor(...DARK);
+                        doc.text(formatPrice(v.price), tblX2 + TABLE_W2 - 1, varY + 4.8 + VAR_ROW2, { align: 'right' });
+                    }
                 } else {
-                    doc.setFont('helvetica', 'bold');
-                    doc.setTextColor(...TEAL);
-                    doc.text(formatPrice(v.price), tblX2 + TABLE_W2 - 1, VAR_START_Y + vi * VAR_ROW2 + 4.8, { align: 'right' });
+                    // Una sola línea — descripción y precio en la misma fila
+                    doc.text(descLines[0] || (v.desc || '-'), tblX2 + 1, varY + 4.8);
+                    if (v.price === 0) {
+                        doc.setTextColor(...GRAY);
+                        doc.text('Sin stock', tblX2 + TABLE_W2 - 1, varY + 4.8, { align: 'right' });
+                    } else {
+                        doc.setFont('helvetica', 'bold');
+                        doc.setTextColor(...DARK);
+                        doc.text(formatPrice(v.price), tblX2 + TABLE_W2 - 1, varY + 4.8, { align: 'right' });
+                    }
                 }
+                varY += thisRowH;
             });
 
             // Badge IVA diferencial
@@ -1125,11 +1154,13 @@ async function generatePDF() {
                 doc.setFillColor(254, 240, 138);
                 doc.setDrawColor(234, 179, 8);
                 doc.setLineWidth(0.2);
-                doc.roundedRect(CX + COL_W2 - 19, yPos + 1.5, 18, 5, 1, 1, 'FD');
+                const badgeH = 5, badgeW = 18;
+                const badgeY = yPos + rowH / 2 - badgeH / 2;
+                doc.roundedRect(CX + COL_W2 - badgeW - 1, badgeY, badgeW, badgeH, 1, 1, 'FD');
                 doc.setFont('helvetica', 'bold');
                 doc.setFontSize(5.5);
                 doc.setTextColor(120, 90, 0);
-                doc.text(`IVA ${p.iva}%`, CX + COL_W2 - 10, yPos + 5.5, { align: 'center' });
+                doc.text(`IVA ${p.iva}%`, CX + COL_W2 - badgeW / 2 - 1, badgeY + 3.5, { align: 'center' });
             }
 
             // Línea inferior
