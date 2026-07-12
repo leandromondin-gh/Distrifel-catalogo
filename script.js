@@ -2242,6 +2242,9 @@ function initCart() {
             qtyValue.value = Math.max(1, Math.min(999, v));
         });
         qtyValue.addEventListener('click', (e) => e.stopPropagation());
+        qtyValue.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') { e.preventDefault(); btn.click(); }
+        });
 
         qtyControl.querySelectorAll('.card-qty-btn').forEach(qBtn => {
             qBtn.addEventListener('click', (e) => {
