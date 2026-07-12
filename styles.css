@@ -1338,7 +1338,8 @@ body.past-hero .nav-home-btn:hover {
 /* Categorías */
 .hero-categories {
     display: flex;
-    gap: 10px;
+    align-items: center;
+    gap: 0;
     margin-bottom: 28px;
     flex-wrap: wrap;
 }
@@ -1347,12 +1348,12 @@ body.past-hero .nav-home-btn:hover {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 12px;
-    background: rgba(255,255,255,0.09);
-    border: 1px solid rgba(255,255,255,0.18);
-    border-radius: var(--radius-lg);
-    padding: 13px 16px;
-    backdrop-filter: blur(4px);
+    gap: 8px;
+    padding: 6px 20px;
+}
+
+.hero-cat + .hero-cat {
+    border-left: 1px solid rgba(255,255,255,0.2);
 }
 
 .hero-cat-icon {
