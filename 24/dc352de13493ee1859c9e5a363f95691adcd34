@@ -1,0 +1,29 @@
+script.js
+  s_a5d95464523b31::t_d250e2e7fe80b2 1116
+  s_a5d95464523b31::t_917f9b9874cd6b 1062
+  s_a5d95464523b31::t_caaea84242ea06 276
+  s_a5d95464523b31::t_41054f7bd8bf63 473,476
+  s_a5d95464523b31::t_1450ae67cb6d53 1157-1159,1163
+  s_a5d95464523b31::t_4ac1e91e55b9f3 1052-1053
+  s_a5d95464523b31::t_45f2f5a937cc23 1112-1114,1117-1123,1125-1136,1138-1147,1149
+  s_a5d95464523b31::t_14033bd7f17b3d 254
+  s_a5d95464523b31::t_9dffe95391e7e7 345,348,350,354,356,361,363,365,367,369
+  s_a5d95464523b31::t_730d88262fea2b 297-303,306-307
+  s_a5d95464523b31::t_a25c4362ef03a3 1101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.12",
+  "base_commit_sha": "24dc352de13493ee1859c9e5a363f95691adcd34",
+  "prompts": {},
+  "sessions": {
+    "s_a5d95464523b31": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9621d220-75ca-4a58-b69b-76112adfddec",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "leandromondin-gh <mondin.leandro@gmail.com>"
+    }
+  }
+}
