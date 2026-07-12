@@ -294,17 +294,9 @@ async function generatePDF() {
             return Math.max(IMG_SIZE + 16, 19 + displayRows * VAR_ROW + 6);
         }
 
-        function variantRowH(v) {
-            doc.setFont('helvetica', 'normal');
-            doc.setFontSize(9.5);
-            const lines = doc.splitTextToSize(v.desc || '-', DESC_W2_COL);
-            return lines.length >= 2 ? VAR_ROW2 * 2 : VAR_ROW2;
-        }
-
         function calcRowH2(p) {
             const variants = p.variants || [];
-            const totalVarH = variants.reduce((sum, v) => sum + variantRowH(v), 0);
-            return Math.max(IMG2 + 21, 26 + totalVarH + 6);
+            return Math.max(IMG2 + 21, 26 + variants.length * VAR_ROW2 + 6);
         }
 
         // Páginas por tipo — el contenido arranca en pág 3 (portada=1, índice=2)
@@ -1109,58 +1101,50 @@ async function generatePDF() {
 
             const VAR_START_Y = TBL_HDR_Y + 3;
 
-            // Filas de variantes con altura variable según longitud de descripción
-            let varY = VAR_START_Y;
-            variants.forEach((v) => {
-                doc.setFont('helvetica', 'normal');
-                doc.setFontSize(9.5);
-                const descLines = doc.splitTextToSize(v.desc || '-', DESC_W2_COL);
-                const isTwoLine = descLines.length >= 2;
-                const thisRowH  = isTwoLine ? VAR_ROW2 * 2 : VAR_ROW2;
-
+            // Filas de variantes — fila única, font dinámico para que no pise el precio
+            variants.forEach((v, vi) => {
+                const rowY = VAR_START_Y + vi * VAR_ROW2;
                 doc.setFillColor(...WHITE);
-                doc.rect(tblX2, varY, TABLE_W2, thisRowH, 'F');
+                doc.rect(tblX2, rowY, TABLE_W2, VAR_ROW2, 'F');
 
-                doc.setTextColor(...DARK);
-                if (isTwoLine) {
-                    // Descripción en 2 líneas, precio debajo
-                    doc.text(descLines[0], tblX2 + 1, varY + 4.8);
-                    doc.text(descLines[1], tblX2 + 1, varY + 4.8 + VAR_ROW2);
-                    if (v.price === 0) {
-                        doc.setTextColor(...GRAY);
-                        doc.text('Sin stock', tblX2 + TABLE_W2 - 1, varY + 4.8 + VAR_ROW2, { align: 'right' });
-                    } else {
-                        doc.setFont('helvetica', 'bold');
-                        doc.setTextColor(...DARK);
-                        doc.text(formatPrice(v.price), tblX2 + TABLE_W2 - 1, varY + 4.8 + VAR_ROW2, { align: 'right' });
-                    }
-                } else {
-                    // Una sola línea — descripción y precio en la misma fila
-                    doc.text(descLines[0] || (v.desc || '-'), tblX2 + 1, varY + 4.8);
-                    if (v.price === 0) {
-                        doc.setTextColor(...GRAY);
-                        doc.text('Sin stock', tblX2 + TABLE_W2 - 1, varY + 4.8, { align: 'right' });
-                    } else {
-                        doc.setFont('helvetica', 'bold');
-                        doc.setTextColor(...DARK);
-                        doc.text(formatPrice(v.price), tblX2 + TABLE_W2 - 1, varY + 4.8, { align: 'right' });
-                    }
+                // Font size dinámico: achica hasta que la descripción entre en DESC_W2_COL
+                let descFs = 9.5, vLbl = v.desc || '-';
+                for (const fs of [9.5, 8.5, 7.5, 6.5]) {
+                    doc.setFont('helvetica', 'normal');
+                    doc.setFontSize(fs);
+                    const fit = doc.splitTextToSize(vLbl, DESC_W2_COL);
+                    descFs = fs;
+                    if (fit.length < 2) break;
                 }
-                varY += thisRowH;
+                doc.setTextColor(...DARK);
+                doc.text(vLbl, tblX2 + 1, rowY + 4.8);
+
+                if (v.price === 0) {
+                    doc.setFont('helvetica', 'normal');
+                    doc.setFontSize(descFs);
+                    doc.setTextColor(...GRAY);
+                    doc.text('Sin stock', tblX2 + TABLE_W2 - 1, rowY + 4.8, { align: 'right' });
+                } else {
+                    doc.setFont('helvetica', 'bold');
+                    doc.setFontSize(descFs);
+                    doc.setTextColor(...DARK);
+                    doc.text(formatPrice(v.price), tblX2 + TABLE_W2 - 1, rowY + 4.8, { align: 'right' });
+                }
             });
 
-            // Badge IVA diferencial
+            // Badge IVA diferencial — debajo de imagen, centrado en columna izquierda
             if (p.iva && p.iva !== 21) {
+                const badgeH = 5, badgeW = 20;
+                const badgeX = CX + (LEFT_W2 - badgeW) / 2;
+                const badgeY = imgY2 + IMG2 + 2;
                 doc.setFillColor(254, 240, 138);
                 doc.setDrawColor(234, 179, 8);
                 doc.setLineWidth(0.2);
-                const badgeH = 5, badgeW = 18;
-                const badgeY = yPos + rowH / 2 - badgeH / 2;
-                doc.roundedRect(CX + COL_W2 - badgeW - 1, badgeY, badgeW, badgeH, 1, 1, 'FD');
+                doc.roundedRect(badgeX, badgeY, badgeW, badgeH, 1, 1, 'FD');
                 doc.setFont('helvetica', 'bold');
                 doc.setFontSize(5.5);
                 doc.setTextColor(120, 90, 0);
-                doc.text(`IVA ${p.iva}%`, CX + COL_W2 - badgeW / 2 - 1, badgeY + 3.5, { align: 'center' });
+                doc.text(`IVA ${p.iva}%`, badgeX + badgeW / 2, badgeY + 3.5, { align: 'center' });
             }
 
             // Línea inferior
