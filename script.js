@@ -1245,6 +1245,7 @@ async function generatePDF() {
         drawIndexPage(typePageMap);
 
         // ── Página 3: Ofertas ──
+        const PW = 210, PH = 297;
         doc.addPage();
         pageNum++;
         const offersImgData = await new Promise(resolve => {
