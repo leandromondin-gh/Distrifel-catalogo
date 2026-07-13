@@ -742,6 +742,19 @@ body.past-hero .nav-home-btn:hover {
     width: 46%;
 }
 
+.offer-slide-banner-overlay--btn-only {
+    top: 18%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    background: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: none;
+    padding: 0;
+    border-radius: 0;
+}
+
 .offer-group-info-block {
     display: flex;
     flex-direction: column;

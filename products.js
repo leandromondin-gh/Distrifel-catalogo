@@ -1959,7 +1959,7 @@ window.DISTRIFEL_OFFERS = [
   { title: "Flexible de Agua Mallado x 1/2\"", groupTitle: "Flexible de Agua", subGroup: "Mallado", variant: "x 1/2\"", image: "imagenes-productos/producto-3.jpg", brand: "alarsa", banner: "banners/Banner-3.png", originalPrice: 2538, discount: 0, boxQty: 1, condition: "50 u. surtidas = -5%", isGroupOffer: true, groupOfferIds: ["oferta-01", "oferta-02"] },
   { title: "Flexible de Agua Mallado x 3/4\"", groupTitle: "Flexible de Agua", subGroup: "Mallado", variant: "x 3/4\"", image: "imagenes-productos/producto-4.jpg", brand: "alarsa", banner: "banners/Banner-3.png", originalPrice: 4750, discount: 0, boxQty: 1, condition: "50 u. surtidas = -5%", isGroupOffer: true, groupOfferIds: ["oferta-01", "oferta-02"] },
 
-  { title: "Aislante Aluminio Puro con Solapa y Tacc", groupTitle: "Aislantes", variant: "", image: "imagenes-productos/producto-114.jpg", brand: "aislatech", banner: "banners/Banner-5.png", originalPrice: 0, discount: 0, boxQty: 1, condition: "+30 u. surtidas = -8%", isGroupOffer: true, groupOfferIds: ["oferta-04"], infoText: "todas las medidas y productos" },
+  { title: "Aislante Aluminio Puro con Solapa y Tacc", groupTitle: "Aislantes", variant: "", image: "imagenes-productos/producto-114.jpg", brand: "aislatech", banner: "banners/Banner-5.png", originalPrice: 0, discount: 0, boxQty: 1, condition: "+30 u. surtidas = -8%", isGroupOffer: true, groupOfferIds: ["oferta-04"], infoText: "todas las medidas y productos", bannerBtnOnly: true },
 
 ];
 

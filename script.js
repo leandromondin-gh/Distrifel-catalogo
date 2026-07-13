@@ -3404,9 +3404,16 @@ function initOffersModal() {
         const heroHtml = first.banner
             ? `<div class="offer-slide-banner-wrap${first.darkBanner ? ' offer-slide-banner-wrap--dark' : ''}">
                 <img class="offer-slide-banner" src="${escapeHtml(first.banner)}" alt="${escapeHtml(g.title)}" onerror="this.style.display='none'">
-                <div class="offer-slide-banner-overlay${first.isGroupOffer ? ' offer-slide-banner-overlay--info' : ''}">
+                <div class="offer-slide-banner-overlay${first.isGroupOffer ? (first.bannerBtnOnly ? ' offer-slide-banner-overlay--btn-only' : ' offer-slide-banner-overlay--info') : ''}">
                     ${first.isGroupOffer
-                        ? `<div class="offer-group-info-block">
+                        ? (first.bannerBtnOnly
+                            ? `<button class="offer-goto-btn"
+                                   data-offer-ids="${(first.groupOfferIds || []).join(',')}"
+                                   data-offer-label="${escapeHtml(g.title)}">
+                                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                                   <span>Ver productos</span>
+                               </button>`
+                            : `<div class="offer-group-info-block">
                                <div class="offer-variant-name">${escapeHtml(g.title)}</div>
                                <div class="offer-group-info-text">${escapeHtml(first.infoText || 'Cobre · Mallado — todas las medidas')}</div>
                                <span class="offer-group-badge">
@@ -3419,7 +3426,7 @@ function initOffersModal() {
                                data-offer-label="${escapeHtml(g.title)}">
                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
                                <span>Ver productos</span>
-                           </button>`
+                           </button>`)
                         : `${offerGroupBlockHtml(g, gi, true)}
                            <button class="offer-add-btn-side" data-idx="${g.items[0].idx}">
                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18">
@@ -3784,7 +3791,7 @@ function updateCartUI() {
                         <div class="cart-item-name-row">
                             <span class="cart-item-name">${escapeHtml(item.name)}</span>
                             ${item.variant ? `<span class="cart-item-variant">${escapeHtml(item.variant)}</span>` : ''}
-                            ${item.ivaRate !== 21 ? `<span class="cart-iva-badge">IVA ${item.ivaRate}%</span>` : ''}
+                            ${item.ivaRate != null && item.ivaRate !== 21 ? `<span class="cart-iva-badge">IVA ${item.ivaRate}%</span>` : ''}
                         </div>
                         <div class="cart-item-controls">
                             <button class="cart-qty-btn" data-action="dec" data-id="${escapeHtml(item.id)}" aria-label="Reducir">−</button>
