@@ -299,9 +299,9 @@ async function generatePDF() {
             return Math.max(IMG2 + 21, 26 + variants.length * VAR_ROW2 + 6);
         }
 
-        // Páginas por tipo — el contenido arranca en pág 3 (portada=1, índice=2)
+        // Páginas por tipo — el contenido arranca en pág 4 (portada=1, índice=2, ofertas=3)
         // (se calcula aquí, después de que CONTENT_TOP/CONTENT_BOT/IMG_SIZE ya están definidos)
-        const typePageMap = computeTypePages(sorted, 3);
+        const typePageMap = computeTypePages(sorted, 4);
 
         // ── Helper: pre-calcular página inicial por tipo (para el índice) ──
         function computeTypePages(productList, startPage) {
@@ -1243,6 +1243,27 @@ async function generatePDF() {
 
         // ── Página 2: Índice ──
         drawIndexPage(typePageMap);
+
+        // ── Página 3: Ofertas ──
+        doc.addPage();
+        pageNum++;
+        const offersImgData = await new Promise(resolve => {
+            const img = new Image();
+            const t = setTimeout(() => resolve(null), 8000);
+            img.onload = () => {
+                clearTimeout(t);
+                try {
+                    const c = document.createElement('canvas');
+                    c.width = 1024; c.height = 1536;
+                    const ctx = c.getContext('2d');
+                    ctx.drawImage(img, 0, 0, c.width, c.height);
+                    resolve(c.toDataURL('image/jpeg', 0.95));
+                } catch { clearTimeout(t); resolve(null); }
+            };
+            img.onerror = () => { clearTimeout(t); resolve(null); };
+            img.src = 'banners/Ofertas-Catalogo.png';
+        });
+        if (offersImgData) doc.addImage(offersImgData, 'JPEG', 0, 0, PW, PH);
 
         doc.addPage();
         pageNum++;
