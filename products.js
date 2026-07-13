@@ -889,7 +889,7 @@ window.DISTRIFEL_PRODUCTS = [
     "image": "imagenes-productos/producto-62.webp",
     "variants": [
       { "code": "GAC4050", "desc": "40X50", "price": 48910 },
-      { "code": "GAC2565", "desc": "25x65", "price": 49853 },
+      { "code": "GAC2565", "desc": "22x65", "price": 49853 },
       { "code": "GAC4060", "desc": "40X60", "price": 54648 },
       { "code": "GAC4565", "desc": "45x65", "price": 57746 },
     ]
