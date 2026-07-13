@@ -326,7 +326,7 @@ async function generatePDF() {
         }
 
         // ── Helper: dibujar header de página ──
-        function addPageHeader(pageNum, isFirstPage) {
+        function addPageHeader(pageNum, isFirstPage, title = 'LISTA DE PRECIOS', subtitle = 'Lista 118  •  Actualizada: 01/07/2026') {
             // Fondo dark navy completo
             doc.setFillColor(...NAVY);
             doc.rect(0, 0, W, HEADER_H, 'F');
@@ -352,14 +352,15 @@ async function generatePDF() {
             doc.setFont('helvetica', 'bold');
             doc.setFontSize(18);
             doc.setTextColor(...WHITE);
-            doc.text('LISTA DE PRECIOS', W - M, 9, { align: 'right' });
+            doc.text(title, W - M, subtitle ? 9 : 13, { align: 'right' });
 
-            // Una sola línea: "Lista 118 • Actualizada: 01/07/2026"
-            doc.setFont('helvetica', 'normal');
-            doc.setFontSize(8);
-            doc.setTextColor(...TEAL);
-            doc.text('Lista 118  •  Actualizada: 01/07/2026', W - M, 16, { align: 'right' });
-
+            // Subtítulo opcional
+            if (subtitle) {
+                doc.setFont('helvetica', 'normal');
+                doc.setFontSize(8);
+                doc.setTextColor(...TEAL);
+                doc.text(subtitle, W - M, 16, { align: 'right' });
+            }
         }
 
         // ── Helper: footer gris con info de contacto ──
@@ -1245,9 +1246,10 @@ async function generatePDF() {
         drawIndexPage(typePageMap);
 
         // ── Página 3: Ofertas ──
-        const PW = 210, PH = 297;
         doc.addPage();
         pageNum++;
+        addPageHeader(pageNum, false, 'OFERTAS DESTACADAS', '');
+        addPageFooter(pageNum);
         const offersImgData = await new Promise(resolve => {
             const img = new Image();
             const t = setTimeout(() => resolve(null), 8000);
@@ -1264,7 +1266,7 @@ async function generatePDF() {
             img.onerror = () => { clearTimeout(t); resolve(null); };
             img.src = 'banners/Ofertas-Catalogo.png';
         });
-        if (offersImgData) doc.addImage(offersImgData, 'JPEG', 0, 0, PW, PH);
+        if (offersImgData) doc.addImage(offersImgData, 'JPEG', 0, HEADER_H, W, H - HEADER_H - FOOTER_H);
 
         doc.addPage();
         pageNum++;
