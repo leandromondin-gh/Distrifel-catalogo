@@ -1,0 +1,19 @@
+script.js
+  s_a5d95464523b31::t_73260ceded4cbd 1248
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.12",
+  "base_commit_sha": "0d26181e1b5d5effdfa9e733d37e3effdcc00c57",
+  "prompts": {},
+  "sessions": {
+    "s_a5d95464523b31": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9621d220-75ca-4a58-b69b-76112adfddec",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "leandromondin-gh <mondin.leandro@gmail.com>"
+    }
+  }
+}
