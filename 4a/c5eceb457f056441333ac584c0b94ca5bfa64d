@@ -1,0 +1,20 @@
+products.js
+  s_a5d95464523b31::t_d241a441f88299 2002-2015
+  s_a5d95464523b31::t_dcf9fd82b22a9d 1962-1963
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "4ac5eceb457f056441333ac584c0b94ca5bfa64d",
+  "prompts": {},
+  "sessions": {
+    "s_a5d95464523b31": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9621d220-75ca-4a58-b69b-76112adfddec",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "leandromondin-gh <mondin.leandro@gmail.com>"
+    }
+  }
+}
