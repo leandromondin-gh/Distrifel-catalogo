@@ -1669,7 +1669,7 @@ body.past-hero .nav-home-btn:hover {
 }
 
 body.past-hero .catalog-section {
-    padding-top: calc(var(--space-2xl) + 80px);
+    padding-top: 92px;
 }
 
 /* Full-width catalog â€” sin max-width, de borde a borde */
@@ -6154,4 +6154,32 @@ body[data-mode="corredor"] .nav-corredor svg {
     .margin-toggle-pill {
         padding: 5px 8px;
     }
+}
+
+/* ========================================
+   STICKY BRANDS BAR — Desktop catálogo
+   ======================================== */
+.sticky-brands-bar {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 990;
+    background: rgba(17, 24, 39, 0.97);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 8px 0;
+    overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+    body.past-hero .sticky-brands-bar {
+        display: block;
+    }
+}
+
+.sticky-brands-bar:hover .brands-track {
+    animation-play-state: paused;
 }
