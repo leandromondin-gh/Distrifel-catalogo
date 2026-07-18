@@ -1,0 +1,23 @@
+styles.css
+  s_5b1427b21f2ab0::t_4fccde522cfb5e 6165,6172
+  s_5b1427b21f2ab0::t_9b0202c883f626 6158-6164,6166-6171,6173-6185
+  s_5b1427b21f2ab0::t_73994d168c230f 1672
+index.html
+  s_5b1427b21f2ab0::t_1ed993eeccb804 75-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "dab777167974ec67e98dad4002478a9a48d66e11",
+  "prompts": {},
+  "sessions": {
+    "s_5b1427b21f2ab0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a996e7b-ed6a-473a-98c0-015b6c805c43",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "leandromondin-gh <mondin.leandro@gmail.com>"
+    }
+  }
+}
