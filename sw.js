@@ -1,5 +1,5 @@
-// v4: bump cache — fix títulos largos PDF
-const CACHE_NAME = 'distrifel-v4';
+// v5: bump cache — baja de ofertas Canplast y Smartfix
+const CACHE_NAME = 'distrifel-v5';
 const ASSETS = [
     './',
     './index.html',

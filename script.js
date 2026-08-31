@@ -2548,11 +2548,25 @@ function loadCartFromStorage() {
         const stored = localStorage.getItem('distrifel_cart');
         if (stored) {
             const parsed = JSON.parse(stored);
-            if (Array.isArray(parsed)) cart.items = parsed;
+            if (Array.isArray(parsed)) cart.items = parsed.map(dropRetiredOffer);
         }
     } catch (e) {
         cart.items = [];
     }
+}
+
+// El carrito vive en localStorage, así que puede traer una oferta dada de baja
+// después de haberla agregado. En ese caso se le saca la metadata de oferta y
+// vuelve al precio de lista, para no seguir aplicando un descuento que ya no existe.
+function dropRetiredOffer(item) {
+    if (!item || !item.isOffer) return item;
+    const sigueVigente = (window.DISTRIFEL_OFFERS || []).some(o =>
+        o.title.toLowerCase().trim() === (item.name || '').toLowerCase().trim() &&
+        (o.variant || '').toLowerCase().trim() === (item.variant || '').toLowerCase().trim()
+    );
+    if (sigueVigente) return item;
+    const { isOffer, originalPrice, discountedPrice, boxQty, ...resto } = item;
+    return { ...resto, price: originalPrice != null ? originalPrice : item.price };
 }
 
 /* ============================================================

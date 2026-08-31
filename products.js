@@ -1944,14 +1944,28 @@ window.DISTRIFEL_PRODUCTS = [
 window.PRICE_MARKUP = 1.0;
 window.DISCOUNT_CLIENTS = [];
 
-window.DISTRIFEL_OFFERS = [
-  { title: "Reguladores Gas Natural", variant: "6 Mts",  image: "img/p14.jpg", brand: "canplast", banner: "banners/Banner-1.png", originalPrice: 58673, discount: 10, boxQty: 12, condition: "caja cerrada" },
-  { title: "Reguladores Gas Natural", variant: "10 mts", image: "img/p14.jpg", brand: "canplast", banner: "banners/Banner-1.png", originalPrice: 64384, discount: 10, boxQty: 12, condition: "caja cerrada" },
-  { title: "Membrana Autoadhesiva", variant: "0,10 cm", image: "img/p24.webp", brand: "smartfix", banner: "banners/Banner-2.png", originalPrice: 20890, discount: 10, boxQty: 6, condition: "caja cerrada" },
-  { title: "Membrana Autoadhesiva", variant: "0,15 cm", image: "img/p24.webp", brand: "smartfix", banner: "banners/Banner-2.png", originalPrice: 31333, discount: 10, boxQty: 4, condition: "caja cerrada" },
-  { title: "Membrana Autoadhesiva", variant: "0,25 cm", image: "img/p24.webp", brand: "smartfix", banner: "banners/Banner-2.png", originalPrice: 52222, discount: 10, boxQty: 2, condition: "caja cerrada" },
-  { title: "Membrana Autoadhesiva", variant: "0,30 cm", image: "img/p24.webp", brand: "smartfix", banner: "banners/Banner-2.png", originalPrice: 59480, discount: 10, boxQty: 2, condition: "caja cerrada" },
+// ─────────────────────────────────────────────────────────────────
+// OFERTAS
+//
+// Para dar de baja una oferta sin perderla, agregarle `active: false`.
+// Queda archivada acá y se reactiva borrando esa propiedad.
+// Todo el sitio (carrusel de ofertas y carrito) consume
+// window.DISTRIFEL_OFFERS, que ya viene filtrado.
+//
+// OJO: la página 3 del PDF es una imagen fija (banners/Ofertas-Catalogo.png),
+// no se arma desde esta lista. Al dar de baja una oferta hay que editar
+// esa imagen aparte.
+// ─────────────────────────────────────────────────────────────────
+window.DISTRIFEL_OFFERS_ALL = [
+  // ── Dadas de baja el 30/08/2026 — ocultas en todo el sitio ──
+  { active: false, title: "Reguladores Gas Natural", variant: "6 Mts",  image: "img/p14.jpg", brand: "canplast", banner: "banners/Banner-1.png", originalPrice: 58673, discount: 10, boxQty: 12, condition: "caja cerrada" },
+  { active: false, title: "Reguladores Gas Natural", variant: "10 mts", image: "img/p14.jpg", brand: "canplast", banner: "banners/Banner-1.png", originalPrice: 64384, discount: 10, boxQty: 12, condition: "caja cerrada" },
+  { active: false, title: "Membrana Autoadhesiva", variant: "0,10 cm", image: "img/p24.webp", brand: "smartfix", banner: "banners/Banner-2.png", originalPrice: 20890, discount: 10, boxQty: 6, condition: "caja cerrada" },
+  { active: false, title: "Membrana Autoadhesiva", variant: "0,15 cm", image: "img/p24.webp", brand: "smartfix", banner: "banners/Banner-2.png", originalPrice: 31333, discount: 10, boxQty: 4, condition: "caja cerrada" },
+  { active: false, title: "Membrana Autoadhesiva", variant: "0,25 cm", image: "img/p24.webp", brand: "smartfix", banner: "banners/Banner-2.png", originalPrice: 52222, discount: 10, boxQty: 2, condition: "caja cerrada" },
+  { active: false, title: "Membrana Autoadhesiva", variant: "0,30 cm", image: "img/p24.webp", brand: "smartfix", banner: "banners/Banner-2.png", originalPrice: 59480, discount: 10, boxQty: 2, condition: "caja cerrada" },
 
+  // ── Activas ──
   { title: "Cobertor de Caños Gris 10 mm", groupTitle: "Cobertor de Caños Gris", variant: "", image: "imagenes-productos/producto-45.jpg", brand: "covertex", banner: "banners/Banner-4.png", originalPrice: 0, discount: 0, boxQty: 1, condition: "5 u. surtidas = -10%", isGroupOffer: true, groupOfferIds: ["oferta-03"], infoText: "10 mm — todas las medidas" },
 
   { title: "Flexible de Agua Cobre x 1/2\"", groupTitle: "Flexible de Agua", subGroup: "Cobre", variant: "x 1/2\"", image: "imagenes-productos/producto-1.jpg", brand: "alarsa", banner: "banners/Banner-3.png", originalPrice: 7630, discount: 0, boxQty: 1, condition: "50 u. surtidas = -5%", isGroupOffer: true, groupOfferIds: ["oferta-01", "oferta-02"] },
@@ -1962,6 +1976,9 @@ window.DISTRIFEL_OFFERS = [
   { title: "Aislante Aluminio Puro con Solapa y Tacc", groupTitle: "Aislantes", variant: "", image: "imagenes-productos/producto-114.jpg", brand: "aislatech", banner: "banners/Banner-5.png", originalPrice: 0, discount: 0, boxQty: 1, condition: "+30 u. surtidas = -8%", isGroupOffer: true, groupOfferIds: ["oferta-04"], infoText: "todas las medidas y productos", bannerBtnOnly: true },
 
 ];
+
+// Lista que consume el sitio: solo las ofertas activas.
+window.DISTRIFEL_OFFERS = window.DISTRIFEL_OFFERS_ALL.filter(o => o.active !== false);
 
 // ─────────────────────────────────────────────────────────────────
 // OFERTAS DE GRUPO — descuento por cantidad total entre productos
