@@ -1,4 +1,4 @@
-// Generado desde "Lista de precios-14.xlsx" — Version-Final
+// Generado desde "Lista de precios-15.xlsx" — Version-Final
 // Para actualizar: editar el Excel y correr el script de conversión
 window.DISTRIFEL_PRODUCTS = [
   {
@@ -10,12 +10,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de agua cobre x 1/2\"",
     "image": "imagenes-productos/producto-1.jpg",
     "variants": [
-      { "code": "15020.0", "desc": "20 cm", "price": 4627 },
-      { "code": "15025.0", "desc": "25 cm", "price": 4988 },
-      { "code": "15030.0", "desc": "30 cm", "price": 5362 },
-      { "code": "15035.0", "desc": "35 cm", "price": 5630 },
-      { "code": "15040.0", "desc": "40 cm", "price": 6549 },
-      { "code": "15050.0", "desc": "50 cm", "price": 7344 },
+      { "code": "15020.0", "desc": "20 cm", "price": 4858 },
+      { "code": "15025.0", "desc": "25 cm", "price": 5237 },
+      { "code": "15030.0", "desc": "30 cm", "price": 5630 },
+      { "code": "15035.0", "desc": "35 cm", "price": 5912 },
+      { "code": "15040.0", "desc": "40 cm", "price": 6876 },
+      { "code": "15050.0", "desc": "50 cm", "price": 7711 },
     ]
   },
   {
@@ -27,12 +27,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de agua cobre x 3/4\"",
     "image": "imagenes-productos/producto-2.jpg",
     "variants": [
-      { "code": "16020.0", "desc": "20 cm", "price": 6734 },
-      { "code": "16025.0", "desc": "25 cm", "price": 7055 },
-      { "code": "16030.0", "desc": "30 cm", "price": 7430 },
-      { "code": "16035.0", "desc": "35 cm", "price": 8155 },
-      { "code": "16040.0", "desc": "40 cm", "price": 8658 },
-      { "code": "16050.0", "desc": "50 cm", "price": 10120 },
+      { "code": "16020.0", "desc": "20 cm", "price": 7071 },
+      { "code": "16025.0", "desc": "25 cm", "price": 7408 },
+      { "code": "16030.0", "desc": "30 cm", "price": 7802 },
+      { "code": "16035.0", "desc": "35 cm", "price": 8563 },
+      { "code": "16040.0", "desc": "40 cm", "price": 9091 },
+      { "code": "16050.0", "desc": "50 cm", "price": 10626 },
     ]
   },
   {
@@ -44,12 +44,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de agua mallado x 1/2\"",
     "image": "imagenes-productos/producto-3.jpg",
     "variants": [
-      { "code": "A20", "desc": "20 cm", "price": 1727 },
-      { "code": "A25", "desc": "25 cm", "price": 1781 },
-      { "code": "A30", "desc": "30 cm", "price": 1850 },
-      { "code": "A35", "desc": "35 cm", "price": 1928 },
-      { "code": "A40", "desc": "40 cm", "price": 2115 },
-      { "code": "A50", "desc": "50 cm", "price": 2296 },
+      { "code": "A20", "desc": "20 cm", "price": 1813 },
+      { "code": "A25", "desc": "25 cm", "price": 1870 },
+      { "code": "A30", "desc": "30 cm", "price": 1942 },
+      { "code": "A35", "desc": "35 cm", "price": 2024 },
+      { "code": "A40", "desc": "40 cm", "price": 2221 },
+      { "code": "A50", "desc": "50 cm", "price": 2411 },
     ]
   },
   {
@@ -61,12 +61,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de agua mallado x 3/4\"",
     "image": "imagenes-productos/producto-4.jpg",
     "variants": [
-      { "code": "F3420", "desc": "20 cm", "price": 3125 },
-      { "code": "F3425", "desc": "25 cm", "price": 3327 },
-      { "code": "F3430", "desc": "30 cm", "price": 3480 },
-      { "code": "F3435", "desc": "35 cm", "price": 4674 },
-      { "code": "F3440", "desc": "40 cm", "price": 3958 },
-      { "code": "F3450", "desc": "50 cm", "price": 4237 },
+      { "code": "F3420", "desc": "20 cm", "price": 3281 },
+      { "code": "F3425", "desc": "25 cm", "price": 3493 },
+      { "code": "F3430", "desc": "30 cm", "price": 3654 },
+      { "code": "F3435", "desc": "35 cm", "price": 4908 },
+      { "code": "F3440", "desc": "40 cm", "price": 4156 },
+      { "code": "F3450", "desc": "50 cm", "price": 4449 },
     ]
   },
   {
@@ -78,8 +78,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de agua monocomando hembra",
     "image": "imagenes-productos/producto-5.webp",
     "variants": [
-      { "code": "393.0", "desc": "40 cm. Pico Corto", "price": 2005 },
-      { "code": "397.0", "desc": "40 cm. Pico Largo", "price": 2394 },
+      { "code": "393.0", "desc": "40 cm. Pico Corto", "price": 2105 },
+      { "code": "397.0", "desc": "40 cm. Pico Largo", "price": 2514 },
     ]
   },
   {
@@ -91,8 +91,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de agua lluvia bidet",
     "image": "imagenes-productos/producto-6.webp",
     "variants": [
-      { "code": "86.0", "desc": "1/2", "price": 2934 },
-      { "code": "85.0", "desc": "3/8", "price": 2763 },
+      { "code": "86.0", "desc": "1/2", "price": 3340 },
+      { "code": "85.0", "desc": "3/8", "price": 3173 },
     ]
   },
   {
@@ -104,8 +104,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de gas aprobado extensibles x 1/2\"",
     "image": "imagenes-productos/flexible-gas-aprobado.webp",
     "variants": [
-      { "code": "11000.0", "desc": "20 a 45 cm", "price": 10295 },
-      { "code": "11001.0", "desc": "40 a 105 cm", "price": 17167 },
+      { "code": "11000.0", "desc": "20 a 45 cm", "price": 10810 },
+      { "code": "11001.0", "desc": "40 a 105 cm", "price": 18023 },
     ]
   },
   {
@@ -117,8 +117,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de gas aprobado extensibles x 3/4\"",
     "image": "imagenes-productos/flexible-gas-aprobado.webp",
     "variants": [
-      { "code": "11002.0", "desc": "20 a 45 cm", "price": 16887 },
-      { "code": "11003.0", "desc": "40 a 99 cm", "price": 26638 },
+      { "code": "11002.0", "desc": "20 a 45 cm", "price": 17731 },
+      { "code": "11003.0", "desc": "40 a 99 cm", "price": 27969 },
     ]
   },
   {
@@ -130,9 +130,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de gas aprobado no extensibles x 1/2\"",
     "image": "imagenes-productos/flexible-gas-aprobado.webp",
     "variants": [
-      { "code": "11004.0", "desc": "30 cm", "price": 3550 },
-      { "code": "11005.0", "desc": "45 cm", "price": 6098 },
-      { "code": "11006.0", "desc": "60 cm", "price": 9057 },
+      { "code": "11004.0", "desc": "30 cm", "price": 10322 },
+      { "code": "11005.0", "desc": "45 cm", "price": 11986 },
+      { "code": "11006.0", "desc": "60 cm", "price": 12985 },
     ]
   },
   {
@@ -144,9 +144,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de gas aprobado no extensibles x 3/4\"",
     "image": "imagenes-productos/flexible-gas-aprobado.webp",
     "variants": [
-      { "code": "11007.0", "desc": "30 cm", "price": 14075 },
-      { "code": "11008.0", "desc": "45 cm", "price": 14588 },
-      { "code": "11009.0", "desc": "60 cm", "price": 15380 },
+      { "code": "11007.0", "desc": "30 cm", "price": 13562 },
+      { "code": "11008.0", "desc": "45 cm", "price": 15317 },
+      { "code": "11009.0", "desc": "60 cm", "price": 16149 },
     ]
   },
   {
@@ -158,8 +158,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de gas aprobado medidor con pilar",
     "image": "imagenes-productos/producto-11.jpg",
     "variants": [
-      { "code": "11012.0", "desc": "1 1/4", "price": 23784 },
-      { "code": "11013.0", "desc": "1 1/8", "price": 23784 },
+      { "code": "11012.0", "desc": "1 1/4", "price": 24973 },
+      { "code": "11013.0", "desc": "1 1/8", "price": 24973 },
     ]
   },
   {
@@ -171,17 +171,17 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de gas no aprobado x 1/2",
     "image": "imagenes-productos/producto-12.webp",
     "variants": [
-      { "code": "C30", "desc": "30 cm", "price": 2280 },
-      { "code": "C40", "desc": "40 cm", "price": 2390 },
-      { "code": "C50", "desc": "50 cm", "price": 2500 },
-      { "code": "C60", "desc": "60 cm", "price": 2611 },
-      { "code": "C80", "desc": "80 cm", "price": 2381 },
-      { "code": "C100", "desc": "100 cm", "price": 3097 },
-      { "code": "C110", "desc": "110 cm", "price": 0 },
-      { "code": "C120", "desc": "120 cm", "price": 3475 },
-      { "code": "C130", "desc": "130 cm", "price": 0 },
-      { "code": "C140", "desc": "140 cm", "price": 0 },
-      { "code": "C150", "desc": "150 cm", "price": 4041 },
+      { "code": "C30", "desc": "30 cm", "price": 2339 },
+      { "code": "C40", "desc": "40 cm", "price": 2453 },
+      { "code": "C50", "desc": "50 cm", "price": 2567 },
+      { "code": "C60", "desc": "60 cm", "price": 2681 },
+      { "code": "C80", "desc": "80 cm", "price": 2909 },
+      { "code": "C100", "desc": "100 cm", "price": 3137 },
+      { "code": "C110", "desc": "110 cm", "price": 3251 },
+      { "code": "C120", "desc": "120 cm", "price": 3365 },
+      { "code": "C130", "desc": "130 cm", "price": 3479 },
+      { "code": "C140", "desc": "140 cm", "price": 3593 },
+      { "code": "C150", "desc": "150 cm", "price": 3707 },
     ]
   },
   {
@@ -222,15 +222,15 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "reguladores gas natural",
     "image": "imagenes-productos/producto-15.jpg",
     "variants": [
-      { "code": "620.0", "desc": "6 Mts", "price": 52710 },
-      { "code": "619.0", "desc": "10 Mts", "price": 47495 },
-      { "code": "600.0", "desc": "16 Mts", "price": 115520 },
-      { "code": "418.0", "desc": "25 Mts", "price": 141920 },
-      { "code": "PLA25N", "desc": "25 Mts NUEVO", "price": 110622 },
-      { "code": "492.0", "desc": "40 Mts", "price": 218810 },
-      { "code": "614.0", "desc": "50 Mts", "price": 334055 },
-      { "code": "612.0", "desc": "75 Mts", "price": 359096 },
-      { "code": "613.0", "desc": "100 Mts", "price": 400193 },
+      { "code": "620.0", "desc": "6 Mts", "price": 55597 },
+      { "code": "619.0", "desc": "10 Mts", "price": 50095 },
+      { "code": "600.0", "desc": "16 Mts", "price": 101638 },
+      { "code": "418.0", "desc": "25 Mts", "price": 149687 },
+      { "code": "PLA25N", "desc": "25 Mts NUEVO", "price": 116675 },
+      { "code": "492.0", "desc": "40 Mts", "price": 230783 },
+      { "code": "614.0", "desc": "50 Mts", "price": 352333 },
+      { "code": "612.0", "desc": "75 Mts", "price": 378746 },
+      { "code": "613.0", "desc": "100 Mts", "price": 422093 },
     ]
   },
   {
@@ -242,11 +242,11 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "reguladores gas natural",
     "image": "imagenes-productos/producto-16.jpg",
     "variants": [
-      { "code": "12.0", "desc": "8,5 Directo", "price": 25010 },
-      { "code": "14.0", "desc": "12 Directo", "price": 26387 },
-      { "code": "15.0", "desc": "20 Directo", "price": 28190 },
-      { "code": "17.0", "desc": "32 Directo", "price": 70049 },
-      { "code": "18.0", "desc": "50 Directo", "price": 77150 },
+      { "code": "12.0", "desc": "8,5 Directo", "price": 26282 },
+      { "code": "14.0", "desc": "12 Directo", "price": 27765 },
+      { "code": "15.0", "desc": "20 Directo", "price": 29567 },
+      { "code": "17.0", "desc": "32 Directo", "price": 73546 },
+      { "code": "18.0", "desc": "50 Directo", "price": 81600 },
     ]
   },
   {
@@ -258,8 +258,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "regulador gas natural",
     "image": "imagenes-productos/producto-17.webp",
     "variants": [
-      { "code": "11.0", "desc": "8,5 m3/h c/flexible", "price": 47476 },
-      { "code": "13.0", "desc": "12 m3/h c/flexible", "price": 50338 },
+      { "code": "11.0", "desc": "8,5 m3/h c/flexible", "price": 51291 },
+      { "code": "13.0", "desc": "12 m3/h c/flexible", "price": 54365 },
     ]
   },
   {
@@ -271,7 +271,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "reguladores gas envasado",
     "image": "imagenes-productos/producto-18.jpg",
     "variants": [
-      { "code": "26.0", "desc": "1 Flexible", "price": 44086 },
+      { "code": "26.0", "desc": "1 Flexible", "price": 47689 },
     ]
   },
   {
@@ -283,7 +283,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "reguladores gas envasado",
     "image": "imagenes-productos/producto-19.webp",
     "variants": [
-      { "code": "25.0", "desc": "2 Flexibles", "price": 69943 },
+      { "code": "25.0", "desc": "2 Flexibles", "price": 75560 },
     ]
   },
   {
@@ -295,9 +295,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "regulador garrafa con manguera",
     "image": "imagenes-productos/producto-20.webp",
     "variants": [
-      { "code": "34.0", "desc": "0,80 Mts", "price": 8711 },
-      { "code": "134.0", "desc": "1.50 Mts", "price": 9400 },
-      { "code": "234.0", "desc": "2.00 Mts", "price": 9856 },
+      { "code": "34.0", "desc": "0,80 Mts", "price": 9167 },
+      { "code": "134.0", "desc": "1.50 Mts", "price": 9908 },
+      { "code": "234.0", "desc": "2.00 Mts", "price": 10385 },
     ]
   },
   {
@@ -309,8 +309,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "regulador cabezal garrafa",
     "image": "imagenes-productos/producto-21.jpg",
     "variants": [
-      { "code": "44.0", "desc": "10 Kg", "price": 6994 },
-      { "code": "45L", "desc": "3 Kg", "price": 5587 },
+      { "code": "44.0", "desc": "10 Kg", "price": 7365 },
+      { "code": "45L", "desc": "3 Kg", "price": 7100 },
     ]
   },
   {
@@ -322,7 +322,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible gas natural nuevo",
     "image": "imagenes-productos/producto-22.webp",
     "variants": [
-      { "code": "63G", "desc": "P/ Reg. 6 mts", "price": 11021 },
+      { "code": "63G", "desc": "P/ Reg. 6 mts", "price": 11975 },
     ]
   },
   {
@@ -346,7 +346,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible gas natural modelo viejo",
     "image": "imagenes-productos/producto-24.webp",
     "variants": [
-      { "code": "63.0", "desc": "aprobado", "price": 19817 },
+      { "code": "63.0", "desc": "aprobado", "price": 21406 },
     ]
   },
   {
@@ -358,7 +358,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible gas natural modelo viejo",
     "image": "imagenes-productos/producto-25.webp",
     "variants": [
-      { "code": "63E", "desc": "economico", "price": 10226 },
+      { "code": "63E", "desc": "economico", "price": 11126 },
     ]
   },
   {
@@ -370,7 +370,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible gas envasado aprobado",
     "image": "imagenes-productos/producto-26.webp",
     "variants": [
-      { "code": "62.0", "desc": "aprobado", "price": 19817 },
+      { "code": "62.0", "desc": "aprobado", "price": 21406 },
     ]
   },
   {
@@ -382,7 +382,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible gas envasado economico",
     "image": "imagenes-productos/producto-27.jpg",
     "variants": [
-      { "code": "62E", "desc": "economico", "price": 10226 },
+      { "code": "62E", "desc": "economico", "price": 11126 },
     ]
   },
   {
@@ -407,8 +407,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "pilar para medidor",
     "image": "imagenes-productos/producto-29.jpg",
     "variants": [
-      { "code": "10000.0", "desc": "1 1/4", "price": 3410 },
-      { "code": "PT.07.01", "desc": "1 1/8", "price": 3668 },
+      { "code": "10000.0", "desc": "1 1/4", "price": 3683 },
+      { "code": "PT.07.01", "desc": "1 1/8", "price": 3961 },
     ]
   },
   {
@@ -420,10 +420,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "membrana autoadhesiva",
     "image": "imagenes-productos/producto-30.webp",
     "variants": [
-      { "code": "PTAME0255", "desc": "0,10 cm", "price": 20890 },
-      { "code": "PTAME0262", "desc": "0,15 cm", "price": 31334 },
-      { "code": "PTAME0278", "desc": "0,25 cm", "price": 52224 },
-      { "code": "PTAME001", "desc": "0,30 cm", "price": 62669 },
+      { "code": "PTAME0255", "desc": "0,10 cm", "price": 21516 },
+      { "code": "PTAME0262", "desc": "0,15 cm", "price": 32274 },
+      { "code": "PTAME0278", "desc": "0,25 cm", "price": 53791 },
+      { "code": "PTAME001", "desc": "0,30 cm", "price": 64549 },
     ]
   },
   {
@@ -435,10 +435,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "cinta anticorrosiva",
     "image": "imagenes-productos/producto-31.jpg",
     "variants": [
-      { "code": "PTANT0001", "desc": "5 cm x 10 Mts", "price": 5340 },
-      { "code": "PTANT0005", "desc": "5 cm x 25 Mts", "price": 15256 },
-      { "code": "PTANT0006", "desc": "10 cm x 25 Mts", "price": 26700 },
-      { "code": "PTANT0007", "desc": "15 cm x 25 Mts", "price": 40048 },
+      { "code": "PTANT0001", "desc": "5 cm x 10 Mts", "price": 6112 },
+      { "code": "PTANT0005", "desc": "5 cm x 25 Mts", "price": 17461 },
+      { "code": "PTANT0006", "desc": "10 cm x 25 Mts", "price": 30557 },
+      { "code": "PTANT0007", "desc": "15 cm x 25 Mts", "price": 45835 },
     ]
   },
   {
@@ -450,8 +450,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "cinta anticorrosiva n 1300",
     "image": "imagenes-productos/producto-32.jpg",
     "variants": [
-      { "code": "PTANT0009", "desc": "0,05 cm x 17 Mts", "price": 12609 },
-      { "code": "PTANT0010", "desc": "0,10 cm x 17 Mts", "price": 25219 },
+      { "code": "PTANT0009", "desc": "0,05 cm x 17 Mts", "price": 14432 },
+      { "code": "PTANT0010", "desc": "0,10 cm x 17 Mts", "price": 28863 },
     ]
   },
   {
@@ -463,8 +463,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "petrolato",
     "image": "imagenes-productos/producto-33.jpg",
     "variants": [
-      { "code": "PTANT0014", "desc": "0,05 cm x 10 Mts", "price": 21041 },
-      { "code": "PTANT0015", "desc": "0,10 cm x 10 Mts", "price": 42080 },
+      { "code": "PTANT0014", "desc": "0,05 cm x 10 Mts", "price": 11766 },
+      { "code": "PTANT0015", "desc": "0,10 cm x 10 Mts", "price": 419859 },
     ]
   },
   {
@@ -476,9 +476,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "imprimador",
     "image": "imagenes-productos/producto-34.jpg",
     "variants": [
-      { "code": "PTAIM0001", "desc": "250 ML", "price": 11401 },
-      { "code": "PTAIM0002", "desc": "1 Lts", "price": 27612 },
-      { "code": "PTAIM0003", "desc": "4 Lts", "price": 105669 },
+      { "code": "PTAIM0001", "desc": "250 ML", "price": 29954 },
+      { "code": "PTAIM0002", "desc": "1 Lts", "price": 12370 },
+      { "code": "PTAIM0003", "desc": "4 Lts", "price": 114644 },
     ]
   },
   {
@@ -490,9 +490,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "llave de gas domiciliarias c/campana",
     "image": "imagenes-productos/producto-35.webp",
     "variants": [
-      { "code": "5012.0", "desc": "1/2", "price": 16454 },
-      { "code": "5015.0", "desc": "3/4", "price": 19640 },
-      { "code": "5027.0", "desc": "1", "price": 46448 },
+      { "code": "5012.0", "desc": "1/2", "price": 17770 },
+      { "code": "5015.0", "desc": "3/4", "price": 21211 },
+      { "code": "5027.0", "desc": "1", "price": 50164 },
     ]
   },
   {
@@ -504,12 +504,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "llave de gas domiciliarias bronce",
     "image": "imagenes-productos/producto-36.jpg",
     "variants": [
-      { "code": "5010.0", "desc": "1/2", "price": 13908 },
-      { "code": "5013.0", "desc": "3/4", "price": 17765 },
-      { "code": "5016.0", "desc": "1", "price": 41505 },
-      { "code": "5018.0", "desc": "1 1/4", "price": 68878 },
-      { "code": "5024.0", "desc": "1 1/2", "price": 117554 },
-      { "code": "5026.0", "desc": "2", "price": 196581 },
+      { "code": "5010.0", "desc": "1/2", "price": 15021 },
+      { "code": "5013.0", "desc": "3/4", "price": 19186 },
+      { "code": "5016.0", "desc": "1", "price": 44825 },
+      { "code": "5018.0", "desc": "1 1/4", "price": 74388 },
+      { "code": "5024.0", "desc": "1 1/2", "price": 126958 },
+      { "code": "5026.0", "desc": "2", "price": 212307 },
     ]
   },
   {
@@ -521,9 +521,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "llave de gas domiciliarias cromo",
     "image": "imagenes-productos/producto-37.webp",
     "variants": [
-      { "code": "5011.0", "desc": "1/2", "price": 15120 },
-      { "code": "5014.0", "desc": "3/4", "price": 18924 },
-      { "code": "5017.0", "desc": "1", "price": 46448 },
+      { "code": "5011.0", "desc": "1/2", "price": 16330 },
+      { "code": "5014.0", "desc": "3/4", "price": 20438 },
+      { "code": "5017.0", "desc": "1", "price": 50164 },
     ]
   },
   {
@@ -535,10 +535,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "llave de gas candado",
     "image": "imagenes-productos/producto-38.jpg",
     "variants": [
-      { "code": "5005.0", "desc": "LLAVE CANDADO H-H 3/4", "price": 18789 },
-      { "code": "5006.0", "desc": "LLAVE CANDADO M-H 3/4", "price": 18789 },
-      { "code": "5007.0", "desc": "LLAVE CANDADO H-H 1", "price": 35821 },
-      { "code": "5008.0", "desc": "LLAVE CANDADO M-H 1", "price": 32565 },
+      { "code": "5005.0", "desc": "LLAVE CANDADO H-H 3/4", "price": 20292 },
+      { "code": "5006.0", "desc": "LLAVE CANDADO M-H 3/4", "price": 20292 },
+      { "code": "5007.0", "desc": "LLAVE CANDADO H-H 1", "price": 38687 },
+      { "code": "5008.0", "desc": "LLAVE CANDADO M-H 1", "price": 35170 },
     ]
   },
   {
@@ -550,12 +550,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "llave esfericas 4 bar",
     "image": "imagenes-productos/producto-39.png",
     "variants": [
-      { "code": "5000.0", "desc": "1/2", "price": 12075 },
-      { "code": "5001.0", "desc": "3/4", "price": 12650 },
-      { "code": "5002.0", "desc": "1", "price": 28637 },
-      { "code": "5003.0", "desc": "1 1/4", "price": 55892 },
-      { "code": "5004.0", "desc": "1 1/2", "price": 89193 },
-      { "code": "5009.0", "desc": "2", "price": 115385 },
+      { "code": "5000.0", "desc": "1/2", "price": 13041 },
+      { "code": "5001.0", "desc": "3/4", "price": 13662 },
+      { "code": "5002.0", "desc": "1", "price": 30928 },
+      { "code": "5003.0", "desc": "1 1/4", "price": 60363 },
+      { "code": "5004.0", "desc": "1 1/2", "price": 96328 },
+      { "code": "5009.0", "desc": "2", "price": 124616 },
     ]
   },
   {
@@ -567,15 +567,15 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "llave esfericas 4 bar p/total",
     "image": "imagenes-productos/producto-40.png",
     "variants": [
-      { "code": "5038.0", "desc": "1/2", "price": 21994 },
-      { "code": "5039.0", "desc": "3/4", "price": 24924 },
-      { "code": "5040.0", "desc": "1", "price": 50568 },
-      { "code": "5041.0", "desc": "1 1/4", "price": 93469 },
-      { "code": "5042.0", "desc": "1 1/2", "price": 128488 },
-      { "code": "5043.0", "desc": "2", "price": 195498 },
-      { "code": "5044.0", "desc": "2 1/2", "price": 467074 },
-      { "code": "5045.0", "desc": "3", "price": 679575 },
-      { "code": "5046.0", "desc": "4", "price": 1387962 },
+      { "code": "5038.0", "desc": "1/2", "price": 23094 },
+      { "code": "5039.0", "desc": "3/4", "price": 26170 },
+      { "code": "5040.0", "desc": "1", "price": 53096 },
+      { "code": "5041.0", "desc": "1 1/4", "price": 98142 },
+      { "code": "5042.0", "desc": "1 1/2", "price": 134912 },
+      { "code": "5043.0", "desc": "2", "price": 205273 },
+      { "code": "5044.0", "desc": "2 1/2", "price": 490428 },
+      { "code": "5045.0", "desc": "3", "price": 713554 },
+      { "code": "5046.0", "desc": "4", "price": 1457360 },
     ]
   },
   {
@@ -587,15 +587,15 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "valvulas esferica de agua",
     "image": "imagenes-productos/producto-41.jpg",
     "variants": [
-      { "code": "12000.0", "desc": "1/2 \"", "price": 5249 },
-      { "code": "12001.0", "desc": "3/4 \"", "price": 7727 },
-      { "code": "12002.0", "desc": "1 \"", "price": 11372 },
-      { "code": "12003.0", "desc": "1 1/4 \"", "price": 19061 },
-      { "code": "12004.0", "desc": "1 1/2 \"", "price": 23995 },
-      { "code": "12005.0", "desc": "2 \"", "price": 43400 },
-      { "code": "12006.0", "desc": "2 1/2 \"", "price": 100806 },
-      { "code": "12007.0", "desc": "3 \"", "price": 152970 },
-      { "code": "12008.0", "desc": "4 \"", "price": 266896 },
+      { "code": "12000.0", "desc": "1/2 \"", "price": 5511 },
+      { "code": "12001.0", "desc": "3/4 \"", "price": 8113 },
+      { "code": "12002.0", "desc": "1 \"", "price": 13437 },
+      { "code": "12003.0", "desc": "1 1/4 \"", "price": 22520 },
+      { "code": "12004.0", "desc": "1 1/2 \"", "price": 28350 },
+      { "code": "12005.0", "desc": "2 \"", "price": 45570 },
+      { "code": "12006.0", "desc": "2 1/2 \"", "price": 105846 },
+      { "code": "12007.0", "desc": "3 \"", "price": 160618 },
+      { "code": "12008.0", "desc": "4 \"", "price": 280241 },
       { "code": "10000101.0", "desc": "1/2”", "price": 2235 },
     ]
   },
@@ -621,7 +621,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "juego de manija - campana - tornillo",
     "image": "imagenes-productos/producto-43.webp",
     "variants": [
-      { "code": "5029.0", "desc": "1/2 Y 3/4", "price": 3508 },
+      { "code": "5029.0", "desc": "1/2 Y 3/4", "price": 3789 },
     ]
   },
   {
@@ -633,12 +633,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "cobertor de caños blanco 5 mm",
     "image": "imagenes-productos/producto-44.jpg",
     "variants": [
-      { "code": "PTETU0121", "desc": "1/2 \" (36 UN.)", "price": 25021 },
-      { "code": "PTETU0122", "desc": "3/4 \" (28 UN.)", "price": 21993 },
-      { "code": "PTETU0123", "desc": "1 \" (23 UN. )", "price": 22191 },
-      { "code": "PTETU0124", "desc": "1 1/4 \" (17 UN.)", "price": 19458 },
-      { "code": "PTETU0125", "desc": "1 1/2 \" (15 UN.)", "price": 19842 },
-      { "code": "PTETU0136", "desc": "2 \" (9 UN.)", "price": 15292 },
+      { "code": "PTETU0121", "desc": "1/2 \" (36 UN.)", "price": 23020 },
+      { "code": "PTETU0122", "desc": "3/4 \" (28 UN.)", "price": 20234 },
+      { "code": "PTETU0123", "desc": "1 \" (23 UN. )", "price": 20416 },
+      { "code": "PTETU0124", "desc": "1 1/4 \" (17 UN.)", "price": 17902 },
+      { "code": "PTETU0125", "desc": "1 1/2 \" (15 UN.)", "price": 18255 },
+      { "code": "PTETU0136", "desc": "2 \" (9 UN.)", "price": 14069 },
     ]
   },
   {
@@ -650,12 +650,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "cobertor de caños gris 10 mm",
     "image": "imagenes-productos/producto-45.jpg",
     "variants": [
-      { "code": "PTETU0010", "desc": "1/2 \" (32 UN.)", "price": 38925 },
-      { "code": "PTETU0011", "desc": "3/4 \" (25 UN.)", "price": 34365 },
-      { "code": "PTETU0012", "desc": "1 \" (20 UN.)", "price": 33774 },
-      { "code": "PTETU0013", "desc": "1 1/4 \" (15 UN.)", "price": 30042 },
-      { "code": "PTETU0014", "desc": "1 1/2 \" (12 UN.)", "price": 27775 },
-      { "code": "PTETU0090", "desc": "2 \" (9 UN.)", "price": 26763 },
+      { "code": "PTETU0010", "desc": "1/2 \" (32 UN.)", "price": 35812 },
+      { "code": "PTETU0011", "desc": "3/4 \" (25 UN.)", "price": 31616 },
+      { "code": "PTETU0012", "desc": "1 \" (20 UN.)", "price": 31072 },
+      { "code": "PTETU0013", "desc": "1 1/4 \" (15 UN.)", "price": 27639 },
+      { "code": "PTETU0014", "desc": "1 1/2 \" (12 UN.)", "price": 25554 },
+      { "code": "PTETU0090", "desc": "2 \" (9 UN.)", "price": 24622 },
     ]
   },
   {
@@ -667,12 +667,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "cobertor de caños blindado 10 mm",
     "image": "imagenes-productos/producto-46.jpg",
     "variants": [
-      { "code": "PTETU0102", "desc": "1/2 \" (32 UN.)", "price": 49287 },
-      { "code": "PTETU0104", "desc": "3/4 \" (25 UN.)", "price": 43488 },
-      { "code": "PTETU0105", "desc": "1 \" (20 UN.)", "price": 42729 },
-      { "code": "PTETU0106", "desc": "1 1/4 \" (15 UN.)", "price": 38034 },
-      { "code": "PTETU0107", "desc": "1 1/2 \" (12 UN.)", "price": 34685 },
-      { "code": "PTETU0108", "desc": "2 \" (9 UN.)", "price": 31748 },
+      { "code": "PTETU0102", "desc": "1/2 \" (32 UN.)", "price": 45345 },
+      { "code": "PTETU0104", "desc": "3/4 \" (25 UN.)", "price": 40076 },
+      { "code": "PTETU0105", "desc": "1 \" (20 UN.)", "price": 39311 },
+      { "code": "PTETU0106", "desc": "1 1/4 \" (15 UN.)", "price": 34992 },
+      { "code": "PTETU0107", "desc": "1 1/2 \" (12 UN.)", "price": 31911 },
+      { "code": "PTETU0108", "desc": "2 \" (9 UN.)", "price": 29209 },
     ]
   },
   {
@@ -684,7 +684,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "canilla esfericas mariposa laton",
     "image": "imagenes-productos/producto-47.jpg",
     "variants": [
-      { "code": "215012.0", "desc": "1/2", "price": 3465 },
+      { "code": "215012.0", "desc": "1/2", "price": 5853 },
       { "code": "215034.0", "desc": "3/4", "price": 8693 },
     ]
   },
@@ -697,8 +697,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "canilla esfericas mariposa plastico",
     "image": "imagenes-productos/producto-48.png",
     "variants": [
-      { "code": "38002301M", "desc": "1/2", "price": 2051 },
-      { "code": "38002302M", "desc": "3/4", "price": 2681 },
+      { "code": "38002301M", "desc": "1/2", "price": 1956 },
+      { "code": "38002302M", "desc": "3/4", "price": 2556 },
     ]
   },
   {
@@ -710,8 +710,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "tornillo de inodoro",
     "image": "imagenes-productos/producto-49.webp",
     "variants": [
-      { "code": "T70N", "desc": "22 X 70", "price": 590 },
-      { "code": "T80N", "desc": "22 X 80", "price": 620 },
+      { "code": "T70N", "desc": "22 X 70", "price": 500 },
+      { "code": "T80N", "desc": "22 X 80", "price": 535 },
     ]
   },
   {
@@ -739,9 +739,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "reja de ventilación esmaltada c/agujero aprobada",
     "image": "imagenes-productos/producto-51.webp",
     "variants": [
-      { "code": "511.0", "desc": "15X15 - 100 mts", "price": 675 },
-      { "code": "512.0", "desc": "15X30 - 200 mts", "price": 1349 },
-      { "code": "513.0", "desc": "20X20 - 200 mts", "price": 1098 },
+      { "code": "511.0", "desc": "15X15 - 100 mts", "price": 779 },
+      { "code": "512.0", "desc": "15X30 - 200 mts", "price": 1559 },
+      { "code": "513.0", "desc": "20X20 - 200 mts", "price": 1266 },
     ]
   },
   {
@@ -753,10 +753,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "reja de piso simple",
     "image": "imagenes-productos/producto-52.jpg",
     "variants": [
-      { "code": "210.0", "desc": "10X10", "price": 1960 },
-      { "code": "212.0", "desc": "12X12", "price": 2243 },
-      { "code": "216.0", "desc": "15X15", "price": 3026 },
-      { "code": "218.0", "desc": "20X20", "price": 4681 },
+      { "code": "210.0", "desc": "10X10", "price": 1979 },
+      { "code": "212.0", "desc": "12X12", "price": 2264 },
+      { "code": "216.0", "desc": "15X15", "price": 3056 },
+      { "code": "218.0", "desc": "20X20", "price": 4726 },
     ]
   },
   {
@@ -768,10 +768,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "tapas de piso simple",
     "image": "imagenes-productos/producto-53.jpg",
     "variants": [
-      { "code": "231.0", "desc": "10X10", "price": 1914 },
-      { "code": "232.0", "desc": "12X12", "price": 2190 },
-      { "code": "233.0", "desc": "15X15", "price": 2985 },
-      { "code": "234.0", "desc": "20X20", "price": 4592 },
+      { "code": "231.0", "desc": "10X10", "price": 1932 },
+      { "code": "232.0", "desc": "12X12", "price": 2212 },
+      { "code": "233.0", "desc": "15X15", "price": 3013 },
+      { "code": "234.0", "desc": "20X20", "price": 4636 },
     ]
   },
   {
@@ -783,9 +783,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "reja de piso giratoria",
     "image": "imagenes-productos/producto-54.jpg",
     "variants": [
-      { "code": "273.0", "desc": "10X10", "price": 3295 },
-      { "code": "274.0", "desc": "12X12", "price": 3843 },
-      { "code": "275.0", "desc": "15X15", "price": 5822 },
+      { "code": "273.0", "desc": "10X10", "price": 3168 },
+      { "code": "274.0", "desc": "12X12", "price": 3696 },
+      { "code": "275.0", "desc": "15X15", "price": 5597 },
     ]
   },
   {
@@ -797,9 +797,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "reja de piso embudo",
     "image": "imagenes-productos/producto-55.webp",
     "variants": [
-      { "code": "206.0", "desc": "10X10", "price": 2452 },
-      { "code": "219.0", "desc": "15X15", "price": 4205 },
-      { "code": "220.0", "desc": "20X20", "price": 6004 },
+      { "code": "206.0", "desc": "10X10", "price": 2476 },
+      { "code": "219.0", "desc": "15X15", "price": 4247 },
+      { "code": "220.0", "desc": "20X20", "price": 6062 },
     ]
   },
   {
@@ -824,7 +824,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "sopapa bronce",
     "image": "imagenes-productos/producto-57.jpg",
     "variants": [
-      { "code": "S40B", "desc": "1 1/2\" c/ rejilla de ac/ inox tornillo de bronce", "price": 4624 },
+      { "code": "S40B", "desc": "1 1/2\" c/ rejilla de ac/ inox tornillo de bronce", "price": 4625 },
       { "code": "S50B", "desc": "2\" c/ rejilla de ac/ inox tornillo de bronce", "price": 5371 },
     ]
   },
@@ -861,9 +861,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flotantes alta presión",
     "image": "imagenes-productos/producto-60.jpg",
     "variants": [
-      { "code": "3001.0", "desc": "1/2", "price": 15185 },
-      { "code": "3002.0", "desc": "3/4", "price": 19412 },
-      { "code": "3003.0", "desc": "1", "price": 27973 },
+      { "code": "3001.0", "desc": "1/2", "price": 15944 },
+      { "code": "3002.0", "desc": "3/4", "price": 20383 },
+      { "code": "3003.0", "desc": "1", "price": 29372 },
     ]
   },
   {
@@ -875,8 +875,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flotante comun varilla larga",
     "image": "imagenes-productos/producto-61.jpg",
     "variants": [
-      { "code": "4001.0", "desc": "1/2", "price": 7670 },
-      { "code": "4002.0", "desc": "3/4", "price": 8311 },
+      { "code": "4001.0", "desc": "1/2", "price": 8054 },
+      { "code": "4002.0", "desc": "3/4", "price": 8727 },
     ]
   },
   {
@@ -942,7 +942,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "canilla duplex lavarropas plastico blanco",
     "image": "imagenes-productos/producto-66.jpg",
     "variants": [
-      { "code": "CLMG", "desc": "1/2 x 3/4", "price": 2541 },
+      { "code": "CLMG", "desc": "1/2 x 3/4", "price": 2542 },
     ]
   },
   {
@@ -979,7 +979,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "canilla de bronce cromada c/ pico",
     "image": "imagenes-productos/producto-69.jpg",
     "variants": [
-      { "code": "2033934.0", "desc": "3/4", "price": 14886 },
+      { "code": "2033934.0", "desc": "3/4", "price": 16375 },
     ]
   },
   {
@@ -991,7 +991,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "canilla esferica forjada palanca roja",
     "image": "imagenes-productos/producto-70.webp",
     "variants": [
-      { "code": "21101.0", "desc": "1", "price": 14129 },
+      { "code": "21101.0", "desc": "1", "price": 15542 },
     ]
   },
   {
@@ -1003,7 +1003,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "canila para riego palanca",
     "image": "imagenes-productos/producto-71.webp",
     "variants": [
-      { "code": "215012.0", "desc": "1/2", "price": 3465 },
+      { "code": "215012.0", "desc": "1/2", "price": 3812 },
     ]
   },
   {
@@ -1015,8 +1015,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "valvula esclusa paso total",
     "image": "imagenes-productos/producto-72.webp",
     "variants": [
-      { "code": "154021.0", "desc": "1", "price": 10770 },
-      { "code": "15402114.0", "desc": "1 1/4", "price": 18065 },
+      { "code": "154021.0", "desc": "1", "price": 11847 },
+      { "code": "15402114.0", "desc": "1 1/4", "price": 19872 },
     ]
   },
   {
@@ -1028,8 +1028,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "valvula esferica media union m-h mariposa",
     "image": "imagenes-productos/producto-73.jpg",
     "variants": [
-      { "code": "1736612.0", "desc": "1/2", "price": 8728 },
-      { "code": "1736634.0", "desc": "3/4", "price": 14005 },
+      { "code": "1736612.0", "desc": "1/2", "price": 9332 },
+      { "code": "1736634.0", "desc": "3/4", "price": 14814 },
     ]
   },
   {
@@ -1225,12 +1225,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "codo h-h",
     "image": "imagenes-productos/producto-88.jpg",
     "variants": [
-      { "code": "1102.0", "desc": "1/2", "price": 2446 },
-      { "code": "1103.0", "desc": "3/4", "price": 3490 },
-      { "code": "1104.0", "desc": "1", "price": 6025 },
-      { "code": "1105.0", "desc": "1 1/4", "price": 10858 },
-      { "code": "1106.0", "desc": "1 1/2", "price": 18937 },
-      { "code": "1107.0", "desc": "2", "price": 26502 },
+      { "code": "1102.0", "desc": "1/2", "price": 2568 },
+      { "code": "1103.0", "desc": "3/4", "price": 3664 },
+      { "code": "1104.0", "desc": "1", "price": 6326 },
+      { "code": "1105.0", "desc": "1 1/4", "price": 11401 },
+      { "code": "1106.0", "desc": "1 1/2", "price": 19884 },
+      { "code": "1107.0", "desc": "2", "price": 27827 },
     ]
   },
   {
@@ -1242,12 +1242,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "tee",
     "image": "imagenes-productos/producto-89.jpg",
     "variants": [
-      { "code": "1002.0", "desc": "1/2", "price": 2696 },
-      { "code": "1003.0", "desc": "3/4", "price": 4606 },
-      { "code": "1004.0", "desc": "1", "price": 7018 },
-      { "code": "1005.0", "desc": "1 1/4", "price": 12428 },
-      { "code": "1006.0", "desc": "1 1/2", "price": 15232 },
-      { "code": "1007.0", "desc": "2", "price": 26014 },
+      { "code": "1002.0", "desc": "1/2", "price": 2831 },
+      { "code": "1003.0", "desc": "3/4", "price": 4836 },
+      { "code": "1004.0", "desc": "1", "price": 7369 },
+      { "code": "1005.0", "desc": "1 1/4", "price": 13049 },
+      { "code": "1006.0", "desc": "1 1/2", "price": 15994 },
+      { "code": "1007.0", "desc": "2", "price": 27315 },
     ]
   },
   {
@@ -1259,12 +1259,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "rosca c/ tuerca",
     "image": "imagenes-productos/producto-90.jpg",
     "variants": [
-      { "code": "1302.0", "desc": "1/2", "price": 1415 },
-      { "code": "1303.0", "desc": "3/4", "price": 2043 },
-      { "code": "1304.0", "desc": "1", "price": 3307 },
-      { "code": "1305.0", "desc": "1 1/4", "price": 5686 },
-      { "code": "1306.0", "desc": "1 1/2", "price": 6741 },
-      { "code": "1307.0", "desc": "2", "price": 11605 },
+      { "code": "1302.0", "desc": "1/2", "price": 1486 },
+      { "code": "1303.0", "desc": "3/4", "price": 2145 },
+      { "code": "1304.0", "desc": "1", "price": 3472 },
+      { "code": "1305.0", "desc": "1 1/4", "price": 5970 },
+      { "code": "1306.0", "desc": "1 1/2", "price": 7078 },
+      { "code": "1307.0", "desc": "2", "price": 12185 },
     ]
   },
   {
@@ -1276,12 +1276,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "union doble",
     "image": "imagenes-productos/producto-91.jpg",
     "variants": [
-      { "code": "1802.0", "desc": "1/2", "price": 6963 },
-      { "code": "1803.0", "desc": "3/4", "price": 9469 },
-      { "code": "1804.0", "desc": "1", "price": 14002 },
-      { "code": "1805.0", "desc": "1 1/4", "price": 31855 },
-      { "code": "1806.0", "desc": "1 1/2", "price": 48914 },
-      { "code": "1807.0", "desc": "2", "price": 74927 },
+      { "code": "1802.0", "desc": "1/2", "price": 7311 },
+      { "code": "1803.0", "desc": "3/4", "price": 9942 },
+      { "code": "1804.0", "desc": "1", "price": 14702 },
+      { "code": "1805.0", "desc": "1 1/4", "price": 33448 },
+      { "code": "1806.0", "desc": "1 1/2", "price": 51360 },
+      { "code": "1807.0", "desc": "2", "price": 78673 },
     ]
   },
   {
@@ -1293,12 +1293,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "codo m-h",
     "image": "imagenes-productos/producto-92.jpg",
     "variants": [
-      { "code": "1202.0", "desc": "1/2", "price": 2292 },
-      { "code": "1203.0", "desc": "3/4", "price": 3425 },
-      { "code": "1204.0", "desc": "1", "price": 6310 },
-      { "code": "1205.0", "desc": "1 1/4", "price": 10550 },
-      { "code": "1206.0", "desc": "1 1/2", "price": 18604 },
-      { "code": "1207.0", "desc": "2", "price": 26361 },
+      { "code": "1202.0", "desc": "1/2", "price": 2407 },
+      { "code": "1203.0", "desc": "3/4", "price": 3596 },
+      { "code": "1204.0", "desc": "1", "price": 6626 },
+      { "code": "1205.0", "desc": "1 1/4", "price": 11078 },
+      { "code": "1206.0", "desc": "1 1/2", "price": 19534 },
+      { "code": "1207.0", "desc": "2", "price": 27679 },
     ]
   },
   {
@@ -1310,12 +1310,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "bridas",
     "image": "imagenes-productos/producto-93.jpg",
     "variants": [
-      { "code": "1702.0", "desc": "1/2", "price": 3110 },
-      { "code": "1703.0", "desc": "3/4", "price": 4142 },
-      { "code": "1704.0", "desc": "1", "price": 5929 },
-      { "code": "1705.0", "desc": "1 1/4", "price": 9469 },
-      { "code": "1706.0", "desc": "1 1/2", "price": 11038 },
-      { "code": "1707.0", "desc": "2", "price": 14410 },
+      { "code": "1702.0", "desc": "1/2", "price": 3266 },
+      { "code": "1703.0", "desc": "3/4", "price": 4349 },
+      { "code": "1704.0", "desc": "1", "price": 6225 },
+      { "code": "1705.0", "desc": "1 1/4", "price": 9942 },
+      { "code": "1706.0", "desc": "1 1/2", "price": 11590 },
+      { "code": "1707.0", "desc": "2", "price": 15130 },
     ]
   },
   {
@@ -1327,12 +1327,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "tapon",
     "image": "imagenes-productos/producto-94.jpg",
     "variants": [
-      { "code": "11002.0", "desc": "1/2", "price": 1441 },
-      { "code": "11003.0", "desc": "3/4", "price": 2137 },
-      { "code": "11004.0", "desc": "1", "price": 3550 },
-      { "code": "11005.0", "desc": "1 1/4", "price": 6098 },
-      { "code": "11006.0", "desc": "1 1/2", "price": 9057 },
-      { "code": "11007.0", "desc": "2", "price": 14075 },
+      { "code": "11002.0", "desc": "1/2", "price": 1513 },
+      { "code": "11003.0", "desc": "3/4", "price": 2244 },
+      { "code": "11004.0", "desc": "1", "price": 3728 },
+      { "code": "11005.0", "desc": "1 1/4", "price": 6403 },
+      { "code": "11006.0", "desc": "1 1/2", "price": 9510 },
+      { "code": "11007.0", "desc": "2", "price": 14779 },
     ]
   },
   {
@@ -1344,12 +1344,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "cuplas",
     "image": "imagenes-productos/producto-95.jpg",
     "variants": [
-      { "code": "1402.0", "desc": "1/2", "price": 1812 },
-      { "code": "1403.0", "desc": "3/4", "price": 2395 },
-      { "code": "1404.0", "desc": "1", "price": 3690 },
-      { "code": "1405.0", "desc": "1 1/4", "price": 5275 },
-      { "code": "1406.0", "desc": "1 1/2", "price": 7411 },
-      { "code": "1407.0", "desc": "2", "price": 12685 },
+      { "code": "1402.0", "desc": "1/2", "price": 1903 },
+      { "code": "1403.0", "desc": "3/4", "price": 2515 },
+      { "code": "1404.0", "desc": "1", "price": 3874 },
+      { "code": "1405.0", "desc": "1 1/4", "price": 5539 },
+      { "code": "1406.0", "desc": "1 1/2", "price": 7782 },
+      { "code": "1407.0", "desc": "2", "price": 13319 },
     ]
   },
   {
@@ -1361,12 +1361,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "buje reducción",
     "image": "imagenes-productos/producto-96.jpg",
     "variants": [
-      { "code": "12202.0", "desc": "3/4 X 1/2", "price": 1293 },
-      { "code": "12204.0", "desc": "1 X 3/4", "price": 2300 },
-      { "code": "12203.0", "desc": "1 X 1/2", "price": 2625 },
-      { "code": "12207.0", "desc": "1 1/4 X 1", "price": 3782 },
-      { "code": "12211.0", "desc": "1 1/2 X 1 1/4", "price": 4785 },
-      { "code": "12216.0", "desc": "2 X 1 1/2", "price": 7000 },
+      { "code": "12202.0", "desc": "3/4 X 1/2", "price": 1358 },
+      { "code": "12204.0", "desc": "1 X 3/4", "price": 2415 },
+      { "code": "12203.0", "desc": "1 X 1/2", "price": 2756 },
+      { "code": "12207.0", "desc": "1 1/4 X 1", "price": 3971 },
+      { "code": "12211.0", "desc": "1 1/2 X 1 1/4", "price": 5024 },
+      { "code": "12216.0", "desc": "2 X 1 1/2", "price": 7350 },
     ]
   },
   {
@@ -1378,12 +1378,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "cupla reducción",
     "image": "imagenes-productos/producto-97.jpg",
     "variants": [
-      { "code": "12302.0", "desc": "3/4 X 1/2", "price": 2549 },
-      { "code": "12304.0", "desc": "1 X 3/4", "price": 3372 },
-      { "code": "12303.0", "desc": "1 X 1/2", "price": 3372 },
-      { "code": "12307.0", "desc": "1 1/4 X 1", "price": 5935 },
-      { "code": "12311.0", "desc": "1 1/2 X 1 1/4", "price": 8425 },
-      { "code": "12316.0", "desc": "2 X 1 1/2", "price": 14274 },
+      { "code": "12302.0", "desc": "3/4 X 1/2", "price": 2676 },
+      { "code": "12304.0", "desc": "1 X 3/4", "price": 3541 },
+      { "code": "12303.0", "desc": "1 X 1/2", "price": 3541 },
+      { "code": "12307.0", "desc": "1 1/4 X 1", "price": 6232 },
+      { "code": "12311.0", "desc": "1 1/2 X 1 1/4", "price": 8846 },
+      { "code": "12316.0", "desc": "2 X 1 1/2", "price": 14988 },
     ]
   },
   {
@@ -1395,12 +1395,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "tee reducción",
     "image": "imagenes-productos/producto-98.jpg",
     "variants": [
-      { "code": "12402.0", "desc": "3/4 X 1/2", "price": 4117 },
-      { "code": "12403.0", "desc": "1 X 1/2", "price": 6587 },
-      { "code": "12404.0", "desc": "1 X 3/4", "price": 6587 },
-      { "code": "12407.0", "desc": "1 1/4 X 1", "price": 10293 },
-      { "code": "12411.0", "desc": "1 1/2 X 1 1/4", "price": 15078 },
-      { "code": "12416.0", "desc": "2 X 1 1/2", "price": 25679 },
+      { "code": "12402.0", "desc": "3/4 X 1/2", "price": 4323 },
+      { "code": "12403.0", "desc": "1 X 1/2", "price": 6916 },
+      { "code": "12404.0", "desc": "1 X 3/4", "price": 6916 },
+      { "code": "12407.0", "desc": "1 1/4 X 1", "price": 10808 },
+      { "code": "12411.0", "desc": "1 1/2 X 1 1/4", "price": 15832 },
+      { "code": "12416.0", "desc": "2 X 1 1/2", "price": 26963 },
     ]
   },
   {
@@ -1412,12 +1412,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "codo reducción",
     "image": "imagenes-productos/producto-99.jpg",
     "variants": [
-      { "code": "12602.0", "desc": "3/4 X 1/2", "price": 3447 },
-      { "code": "12604.0", "desc": "1 X 3/4", "price": 7976 },
-      { "code": "12603.0", "desc": "1 X 1/2", "price": 7976 },
-      { "code": "12607.0", "desc": "1 1/4 X 1", "price": 10858 },
-      { "code": "12611.0", "desc": "1 1/2 X 1 1/4", "price": 18938 },
-      { "code": "12616.0", "desc": "2 X 1 1/2", "price": 26502 },
+      { "code": "12602.0", "desc": "3/4 X 1/2", "price": 3619 },
+      { "code": "12604.0", "desc": "1 X 3/4", "price": 8375 },
+      { "code": "12603.0", "desc": "1 X 1/2", "price": 8375 },
+      { "code": "12607.0", "desc": "1 1/4 X 1", "price": 11401 },
+      { "code": "12611.0", "desc": "1 1/2 X 1 1/4", "price": 19885 },
+      { "code": "12616.0", "desc": "2 X 1 1/2", "price": 27827 },
     ]
   },
   {
@@ -1429,8 +1429,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "rosca c/ tuerca reducción",
     "image": "imagenes-productos/producto-100.jpg",
     "variants": [
-      { "code": "12502.0", "desc": "3/4 X 1/2", "price": 1913 },
-      { "code": "12504.0", "desc": "1 X 3/4", "price": 2630 },
+      { "code": "12502.0", "desc": "3/4 X 1/2", "price": 2009 },
+      { "code": "12504.0", "desc": "1 X 3/4", "price": 2762 },
     ]
   },
   {
@@ -1442,12 +1442,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "niple de 1/2",
     "image": "imagenes-productos/producto-101.jpg",
     "variants": [
-      { "code": "11302.0", "desc": "X 5", "price": 2393 },
-      { "code": "11402.0", "desc": "X 8", "price": 4040 },
-      { "code": "11502.0", "desc": "X 10", "price": 4785 },
-      { "code": "11602.0", "desc": "X 12", "price": 6330 },
-      { "code": "11702.0", "desc": "X 15", "price": 7694 },
-      { "code": "11802.0", "desc": "X 20", "price": 9881 },
+      { "code": "11302.0", "desc": "X 5", "price": 2513 },
+      { "code": "11402.0", "desc": "X 8", "price": 4242 },
+      { "code": "11502.0", "desc": "X 10", "price": 5024 },
+      { "code": "11602.0", "desc": "X 12", "price": 6646 },
+      { "code": "11702.0", "desc": "X 15", "price": 8079 },
+      { "code": "11802.0", "desc": "X 20", "price": 10375 },
     ]
   },
   {
@@ -1459,12 +1459,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "niple de 3/4",
     "image": "imagenes-productos/producto-102.jpg",
     "variants": [
-      { "code": "11303.0", "desc": "X 5", "price": 3628 },
-      { "code": "11403.0", "desc": "X 8", "price": 4863 },
-      { "code": "11503.0", "desc": "X 10", "price": 5018 },
-      { "code": "11603.0", "desc": "X 12", "price": 8311 },
-      { "code": "11703.0", "desc": "X 15", "price": 10446 },
-      { "code": "11803.0", "desc": "X 20", "price": 13431 },
+      { "code": "11303.0", "desc": "X 5", "price": 3809 },
+      { "code": "11403.0", "desc": "X 8", "price": 5106 },
+      { "code": "11503.0", "desc": "X 10", "price": 5269 },
+      { "code": "11603.0", "desc": "X 12", "price": 8727 },
+      { "code": "11703.0", "desc": "X 15", "price": 10968 },
+      { "code": "11803.0", "desc": "X 20", "price": 14103 },
     ]
   },
   {
@@ -1476,12 +1476,12 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "niples de 1",
     "image": "imagenes-productos/producto-103.jpg",
     "variants": [
-      { "code": "11304.0", "desc": "X 5", "price": 4785 },
-      { "code": "11404.0", "desc": "X 8", "price": 7564 },
-      { "code": "11504.0", "desc": "X 10", "price": 9314 },
-      { "code": "11604.0", "desc": "X 12", "price": 11269 },
-      { "code": "11704.0", "desc": "X 15", "price": 13998 },
-      { "code": "11804.0", "desc": "X 20", "price": 19746 },
+      { "code": "11304.0", "desc": "X 5", "price": 5024 },
+      { "code": "11404.0", "desc": "X 8", "price": 7942 },
+      { "code": "11504.0", "desc": "X 10", "price": 9780 },
+      { "code": "11604.0", "desc": "X 12", "price": 11832 },
+      { "code": "11704.0", "desc": "X 15", "price": 14698 },
+      { "code": "11804.0", "desc": "X 20", "price": 20733 },
     ]
   },
   {
@@ -1493,9 +1493,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "niples conexión de 1/2",
     "image": "imagenes-productos/producto-104.jpg",
     "variants": [
-      { "code": "11902.0", "desc": "X 10", "price": 5429 },
-      { "code": "12002.0", "desc": "X 15", "price": 11372 },
-      { "code": "12102.0", "desc": "X 20", "price": 10858 },
+      { "code": "11902.0", "desc": "X 10", "price": 5700 },
+      { "code": "12002.0", "desc": "X 15", "price": 11941 },
+      { "code": "12102.0", "desc": "X 20", "price": 11401 },
     ]
   },
   {
@@ -1507,9 +1507,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "niples conexión de 3/4",
     "image": "imagenes-productos/producto-105.jpg",
     "variants": [
-      { "code": "11903.0", "desc": "X 10", "price": 7564 },
-      { "code": "12003.0", "desc": "X 15", "price": 19061 },
-      { "code": "12103.0", "desc": "X 20", "price": 16390 },
+      { "code": "11903.0", "desc": "X 10", "price": 7942 },
+      { "code": "12003.0", "desc": "X 15", "price": 20014 },
+      { "code": "12103.0", "desc": "X 20", "price": 17210 },
     ]
   },
   {
@@ -1521,9 +1521,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "niples conexión de 1",
     "image": "imagenes-productos/producto-106.jpg",
     "variants": [
-      { "code": "11904.0", "desc": "X 10", "price": 10370 },
-      { "code": "12004.0", "desc": "X 15", "price": 23995 },
-      { "code": "12104.0", "desc": "X 20", "price": 20430 },
+      { "code": "11904.0", "desc": "X 10", "price": 10888 },
+      { "code": "12004.0", "desc": "X 15", "price": 25195 },
+      { "code": "12104.0", "desc": "X 20", "price": 21452 },
     ]
   },
   {
@@ -1535,10 +1535,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "tee normal",
     "image": "imagenes-productos/producto-107.jpg",
     "variants": [
-      { "code": "201.0", "desc": "13", "price": 2367 },
-      { "code": "202.0", "desc": "19", "price": 3703 },
-      { "code": "203.0", "desc": "25", "price": 7922 },
-      { "code": "204.0", "desc": "32", "price": 13172 },
+      { "code": "201.0", "desc": "13", "price": 2485 },
+      { "code": "202.0", "desc": "19", "price": 3888 },
+      { "code": "203.0", "desc": "25", "price": 8318 },
+      { "code": "204.0", "desc": "32", "price": 13831 },
     ]
   },
   {
@@ -1550,10 +1550,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "codo normal",
     "image": "imagenes-productos/producto-108.jpg",
     "variants": [
-      { "code": "101.0", "desc": "13", "price": 1548 },
-      { "code": "102.0", "desc": "19", "price": 3308 },
-      { "code": "103.0", "desc": "25", "price": 6631 },
-      { "code": "104.0", "desc": "32", "price": 8650 },
+      { "code": "101.0", "desc": "13", "price": 1625 },
+      { "code": "102.0", "desc": "19", "price": 3473 },
+      { "code": "103.0", "desc": "25", "price": 6963 },
+      { "code": "104.0", "desc": "32", "price": 9082 },
     ]
   },
   {
@@ -1565,10 +1565,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "unión normal",
     "image": "imagenes-productos/producto-109.jpg",
     "variants": [
-      { "code": "301.0", "desc": "13", "price": 1426 },
-      { "code": "302.0", "desc": "19", "price": 2367 },
-      { "code": "303.0", "desc": "25", "price": 3703 },
-      { "code": "304.0", "desc": "32", "price": 7102 },
+      { "code": "301.0", "desc": "13", "price": 1497 },
+      { "code": "302.0", "desc": "19", "price": 2485 },
+      { "code": "303.0", "desc": "25", "price": 3888 },
+      { "code": "304.0", "desc": "32", "price": 7457 },
     ]
   },
   {
@@ -1580,10 +1580,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "tubo m. normal",
     "image": "imagenes-productos/producto-110.jpg",
     "variants": [
-      { "code": "401.0", "desc": "13", "price": 1335 },
-      { "code": "402.0", "desc": "19", "price": 2458 },
-      { "code": "403.0", "desc": "25", "price": 4826 },
-      { "code": "404.0", "desc": "32", "price": 7618 },
+      { "code": "401.0", "desc": "13", "price": 1402 },
+      { "code": "402.0", "desc": "19", "price": 2581 },
+      { "code": "403.0", "desc": "25", "price": 5067 },
+      { "code": "404.0", "desc": "32", "price": 7999 },
     ]
   },
   {
@@ -1595,10 +1595,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "tubo hembra normal",
     "image": "imagenes-productos/producto-111.jpg",
     "variants": [
-      { "code": "501.0", "desc": "13", "price": 16390 },
-      { "code": "502.0", "desc": "19", "price": 2580 },
-      { "code": "503.0", "desc": "25", "price": 5039 },
-      { "code": "504.0", "desc": "32", "price": 7315 },
+      { "code": "501.0", "desc": "13", "price": 17210 },
+      { "code": "502.0", "desc": "19", "price": 2709 },
+      { "code": "503.0", "desc": "25", "price": 5291 },
+      { "code": "504.0", "desc": "32", "price": 7681 },
     ]
   },
   {
@@ -1673,8 +1673,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "malla advertencia",
     "image": "imagenes-productos/producto-117.png",
     "variants": [
-      { "code": "187.0", "desc": "15 cm x 100 mts", "price": 70625 },
-      { "code": "188.0", "desc": "30 cm x 100 mts", "price": 141250 },
+      { "code": "187.0", "desc": "15 cm x 100 mts", "price": 76467 },
+      { "code": "188.0", "desc": "30 cm x 100 mts", "price": 152934 },
     ]
   },
   {
@@ -1686,7 +1686,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "kit flexible conex. radiador y calef.",
     "image": "imagenes-productos/producto-118.jpg",
     "variants": [
-      { "code": "13000.0", "desc": "8 cm a 12 cm", "price": 20521 },
+      { "code": "13000.0", "desc": "8 cm a 12 cm", "price": 24358 },
     ]
   },
   {
@@ -1748,9 +1748,9 @@ window.DISTRIFEL_PRODUCTS = [
     "image": "imagenes-productos/producto-123.jpg",
     "variants": [
       { "code": "T18", "desc": "1/8", "price": 229 },
-      { "code": "T14", "desc": "1/4", "price": 254 },
+      { "code": "T14", "desc": "1/4", "price": 255 },
       { "code": "T38", "desc": "3/8", "price": 350 },
-      { "code": "T12", "desc": "1/2", "price": 621 },
+      { "code": "T12", "desc": "1/2", "price": 622 },
     ]
   },
   {
@@ -1762,10 +1762,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "entre rosca p/ virola",
     "image": "imagenes-productos/producto-124.jpg",
     "variants": [
-      { "code": "E18", "desc": "1/8", "price": 943 },
-      { "code": "E14", "desc": "1/4", "price": 441 },
-      { "code": "E38", "desc": "3/8", "price": 395 },
-      { "code": "E12", "desc": "1/2", "price": 604 },
+      { "code": "E18", "desc": "1/8", "price": 395 },
+      { "code": "E14", "desc": "1/4", "price": 442 },
+      { "code": "E38", "desc": "3/8", "price": 694 },
+      { "code": "E12", "desc": "1/2", "price": 943 },
     ]
   },
   {
@@ -1778,7 +1778,7 @@ window.DISTRIFEL_PRODUCTS = [
     "image": "imagenes-productos/producto-125.jpg",
     "variants": [
       { "code": "TM18", "desc": "1/8", "price": 438 },
-      { "code": "TM14", "desc": "1/4", "price": 497 },
+      { "code": "TM14", "desc": "1/4", "price": 498 },
       { "code": "TM38", "desc": "3/8", "price": 683 },
       { "code": "TM12", "desc": "1/2", "price": 870 },
     ]
@@ -1807,10 +1807,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "virolas de aluminio ( x 100)",
     "image": "imagenes-productos/producto-127.jpg",
     "variants": [
-      { "code": "VA18", "desc": "1/8", "price": 8505 },
-      { "code": "VA516", "desc": "5/16", "price": 8505 },
-      { "code": "VA38", "desc": "3/8", "price": 9416 },
-      { "code": "VA12", "desc": "1/2", "price": 15086 },
+      { "code": "VA18", "desc": "1/8", "price": 85 },
+      { "code": "VA516", "desc": "5/16", "price": 85 },
+      { "code": "VA38", "desc": "3/8", "price": 94 },
+      { "code": "VA12", "desc": "1/2", "price": 151 },
     ]
   },
   {
@@ -1824,7 +1824,7 @@ window.DISTRIFEL_PRODUCTS = [
     "variants": [
       { "code": "MM14", "desc": "1/8", "price": 1068 },
       { "code": "MM18", "desc": "1/4", "price": 1325 },
-      { "code": "MM38", "desc": "3/8", "price": 1609 },
+      { "code": "MM38", "desc": "3/8", "price": 1610 },
     ]
   },
   {
@@ -1836,9 +1836,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "codo hembra -hembra",
     "image": "imagenes-productos/producto-129.jpg",
     "variants": [
-      { "code": "HH18", "desc": "1/8", "price": 1419 },
-      { "code": "HH14", "desc": "1/4", "price": 1082 },
-      { "code": "HH38", "desc": "3/8", "price": 1440 },
+      { "code": "HH18", "desc": "1/8", "price": 1420 },
+      { "code": "HH14", "desc": "1/4", "price": 1083 },
+      { "code": "HH38", "desc": "3/8", "price": 1441 },
     ]
   },
   {
@@ -1851,7 +1851,7 @@ window.DISTRIFEL_PRODUCTS = [
     "image": "imagenes-productos/producto-130.jpg",
     "variants": [
       { "code": "HM18", "desc": "1/8", "price": 1177 },
-      { "code": "HM14", "desc": "1/4", "price": 1222 },
+      { "code": "HM14", "desc": "1/4", "price": 1223 },
       { "code": "MH38", "desc": "3/8", "price": 1462 },
     ]
   },
@@ -1878,10 +1878,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "tapa",
     "image": "imagenes-productos/producto-132.jpg",
     "variants": [
-      { "code": "TA18", "desc": "1/8", "price": 310 },
+      { "code": "TA18", "desc": "1/8", "price": 311 },
       { "code": "TA14", "desc": "1/4", "price": 310 },
       { "code": "TA38", "desc": "3/8", "price": 440 },
-      { "code": "TA12", "desc": "1/2", "price": 660 },
+      { "code": "TA12", "desc": "1/2", "price": 661 },
     ]
   },
   {
@@ -1893,10 +1893,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "cuplas",
     "image": "imagenes-productos/producto-133.webp",
     "variants": [
-      { "code": "C18", "desc": "1/8", "price": 346 },
-      { "code": "C14", "desc": "1/4", "price": 466 },
-      { "code": "C38", "desc": "3/8", "price": 638 },
-      { "code": "C12", "desc": "1/2", "price": 1056 },
+      { "code": "C18", "desc": "1/8", "price": 345 },
+      { "code": "C14", "desc": "1/4", "price": 465 },
+      { "code": "C38", "desc": "3/8", "price": 644 },
+      { "code": "C12", "desc": "1/2", "price": 1052 },
     ]
   },
   {
@@ -1908,7 +1908,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "tee manguera para gas",
     "image": "imagenes-productos/producto-134.jpg",
     "variants": [
-      { "code": "TM", "desc": "-", "price": 1464 },
+      { "code": "TM", "desc": "-", "price": 1459 },
     ]
   },
   {
@@ -1920,7 +1920,7 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "union manguera",
     "image": "imagenes-productos/producto-135.jpg",
     "variants": [
-      { "code": "UM", "desc": "-", "price": 522 },
+      { "code": "UM", "desc": "-", "price": 520 },
     ]
   },
   {
@@ -1932,8 +1932,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "mariposa",
     "image": "imagenes-productos/producto-136.webp",
     "variants": [
-      { "code": "25.0", "desc": "3 Kg", "price": 1777 },
-      { "code": "24.0", "desc": "10 Kg", "price": 2987 },
+      { "code": "25.0", "desc": "3 Kg", "price": 2007 },
+      { "code": "24.0", "desc": "10 Kg", "price": 3374 },
     ]
   },
 ];
