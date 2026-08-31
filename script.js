@@ -58,6 +58,13 @@ function initDownloads() {
    GENERADOR DE PDF
    ============================================================ */
 
+// Número de lista y fecha de vigencia. Al actualizar precios, cambiar acá:
+// se usa en el header de cada página del PDF y en la portada.
+// El pie de la web tiene su propia copia en index.html (.footer-list).
+const LIST_NUMBER = 119;
+const LIST_DATE   = '30/08/2026';
+const LIST_INFO   = `Lista ${LIST_NUMBER}  •  Actualizada: ${LIST_DATE}`;
+
 function drawImgToCanvas(img, contain, targetW, targetH) {
     const c = document.createElement('canvas');
     c.width = targetW; c.height = targetH;
@@ -267,13 +274,18 @@ async function generatePDF() {
         // ── Constantes 2 columnas ──
         const COL_GAP2    = 5;
         const COL_W2      = (W - M * 2 - COL_GAP2) / 2;   // ~90.5 mm
-        const IMG2        = 20;
-        const LEFT_W2     = 38;                             // img(20) + gap(3) + brand(15)
+        const LEFT_W2     = 38;                             // ancho de la columna imagen + marca
+        const IMG_MIN2    = 30;                             // lado mínimo de la imagen
+        const IMG_MAX2    = LEFT_W2;                        // lado máximo (ancho de la columna)
+        const BRAND_H2    = 7;                              // alto reservado al logo, debajo de la imagen
         const DIV_X2_REL  = LEFT_W2 + 3;                   // 41 mm desde inicio de col
         const TBL_X2_REL  = DIV_X2_REL + 3;               // 44 mm desde inicio de col
         const TABLE_W2    = COL_W2 - TBL_X2_REL;          // ~46 mm
-        const VAR_ROW2    = 7;                              // alto fila variante (era 9)
-        const DESC_W2_COL = TABLE_W2 - 19;                 // ancho columna descripción (~27mm)
+        const VAR_ROW2    = 8;                              // alto fila variante (era 7)
+        const PRICE_W2    = 21;                             // ancho reservado a la columna precio
+        const COL_SEP2    = 2.5;                            // separación mínima descripción/precio
+        const DESC_W2_COL = TABLE_W2 - PRICE_W2 - COL_SEP2; // ancho columna descripción (~23mm)
+        const FS_LADDER   = [11.5, 10.5, 9.5, 8.5, 7.5, 6.5, 5.5]; // cuerpos, de mayor a menor
 
         // Colores
         const NAVY      = [17, 24, 39];
@@ -294,9 +306,36 @@ async function generatePDF() {
             return Math.max(IMG_SIZE + 16, 19 + displayRows * VAR_ROW + 6);
         }
 
+        // El título ocupa el ancho completo de la columna: casi siempre entra en
+        // una línea, lo que libera alto para agrandar la imagen.
+        function titleLayout2(p) {
+            doc.setFont('helvetica', 'bold');
+            for (const fs of [13, 12, 11, 10]) {
+                doc.setFontSize(fs);
+                const lines = doc.splitTextToSize(p.title || '', COL_W2 - 1);
+                if (lines.length <= 1) return { fs, lines };
+            }
+            doc.setFontSize(10);
+            return { fs: 10, lines: doc.splitTextToSize(p.title || '', COL_W2 - 1).slice(0, 2) };
+        }
+
+        // Alto del bloque de título (hasta donde arrancan imagen y tabla)
+        function topPad2(p) {
+            return titleLayout2(p).lines.length === 1 ? 9 : 15;
+        }
+
         function calcRowH2(p) {
             const variants = p.variants || [];
-            return Math.max(IMG2 + 21, 26 + variants.length * VAR_ROW2 + 6);
+            const top = topPad2(p);
+            const hTable = top + 10 + variants.length * VAR_ROW2;
+            const hImage = top + IMG_MIN2 + BRAND_H2 + 4;
+            return Math.max(hImage, hTable);
+        }
+
+        // La imagen crece hasta llenar el alto libre de la columna izquierda
+        function imgSize2(p, rowH) {
+            const avail = rowH - topPad2(p) - BRAND_H2 - 4;
+            return Math.max(IMG_MIN2, Math.min(IMG_MAX2, avail));
         }
 
         // Páginas por tipo — el contenido arranca en pág 4 (portada=1, índice=2, ofertas=3)
@@ -326,7 +365,7 @@ async function generatePDF() {
         }
 
         // ── Helper: dibujar header de página ──
-        function addPageHeader(pageNum, isFirstPage, title = 'LISTA DE PRECIOS', subtitle = 'Lista 118  •  Actualizada: 01/07/2026') {
+        function addPageHeader(pageNum, isFirstPage, title = 'LISTA DE PRECIOS', subtitle = LIST_INFO) {
             // Fondo dark navy completo
             doc.setFillColor(...NAVY);
             doc.rect(0, 0, W, HEADER_H, 'F');
@@ -1039,39 +1078,36 @@ async function generatePDF() {
             doc.setFillColor(...WHITE);
             doc.rect(CX, yPos, COL_W2, rowH, 'F');
 
-            // Título
+            // Título — ocupa el ancho completo de la columna
+            const tl2 = titleLayout2(p);
             doc.setFont('helvetica', 'bold');
+            doc.setFontSize(tl2.fs);
             doc.setTextColor(...DARK);
-            let titleLines2, titleFontSize = 11;
-            for (const fs of [11, 10, 9, 8]) {
-                doc.setFontSize(fs);
-                titleLines2 = doc.splitTextToSize(p.title || '', LEFT_W2);
-                titleFontSize = fs;
-                if (titleLines2.length <= 2) break;
-            }
-            doc.text(titleLines2.slice(0, 2), CX, yPos + 7);
+            doc.text(tl2.lines, CX, yPos + 6);
 
-            // Imagen
-            const imgY2 = yPos + 17;
+            // Imagen — cuadrada, centrada en la columna izquierda, tamaño adaptativo
+            const IMG2 = imgSize2(p, rowH);
+            const imgY2 = yPos + topPad2(p);
+            const imgX2 = CX + (LEFT_W2 - IMG2) / 2;
             doc.setFillColor(248, 250, 252);
-            doc.roundedRect(CX, imgY2, IMG2, IMG2, 1.5, 1.5, 'F');
+            doc.roundedRect(imgX2, imgY2, IMG2, IMG2, 1.5, 1.5, 'F');
             doc.setDrawColor(220, 226, 232);
             doc.setLineWidth(0.2);
-            doc.roundedRect(CX, imgY2, IMG2, IMG2, 1.5, 1.5, 'D');
+            doc.roundedRect(imgX2, imgY2, IMG2, IMG2, 1.5, 1.5, 'D');
             const img64 = imgCache[p.id];
             if (img64) {
-                try { doc.addImage(img64, 'JPEG', CX + 1, imgY2 + 1, IMG2 - 2, IMG2 - 2); } catch {}
+                try { doc.addImage(img64, 'JPEG', imgX2 + 1, imgY2 + 1, IMG2 - 2, IMG2 - 2); } catch {}
             }
 
-            // Logo de marca
+            // Logo de marca — debajo de la imagen, centrado
             const brandB64c = (window.BRAND_LOGOS_B64 && p.brand) ? window.BRAND_LOGOS_B64[p.brand] : null;
-            const bAreaX = CX + IMG2 + 2;
-            const bAreaW = LEFT_W2 - IMG2 - 2;
+            const bAreaX = CX;
+            const bAreaW = LEFT_W2;
             const ls2 = LOGO_SIZES[p.brand] || { w: 22, h: 9 };
-            const scale2 = Math.min(bAreaW / ls2.w, 1);
+            const scale2 = Math.min(bAreaW / ls2.w, BRAND_H2 / ls2.h, 1);
             const lw2 = ls2.w * scale2, lh2 = ls2.h * scale2;
             const lx2 = bAreaX + (bAreaW - lw2) / 2;
-            const ly2 = imgY2 + (IMG2 - lh2) / 2;
+            const ly2 = imgY2 + IMG2 + 1 + (BRAND_H2 - lh2) / 2;
             if (brandB64c) {
                 const bFmt2 = brandB64c.startsWith('data:image/png') ? 'PNG' : brandB64c.startsWith('data:image/webp') ? 'WEBP' : 'JPEG';
                 try { doc.addImage(brandB64c, bFmt2, lx2, ly2, lw2, lh2); } catch {}
@@ -1080,20 +1116,20 @@ async function generatePDF() {
                 doc.setFont('helvetica', 'bold');
                 doc.setFontSize(7);
                 doc.setTextColor(...TEAL);
-                doc.text(bn2.toUpperCase(), bAreaX + bAreaW / 2, imgY2 + IMG2 / 2 + 1, { align: 'center' });
+                doc.text(bn2.toUpperCase(), bAreaX + bAreaW / 2, imgY2 + IMG2 + 1 + BRAND_H2 / 2 + 1, { align: 'center' });
             }
 
-            // Línea divisoria vertical
+            // Línea divisoria vertical — arranca bajo el título, que ocupa todo el ancho
             const divX2 = CX + DIV_X2_REL;
             doc.setDrawColor(...GRAY_LINE);
             doc.setLineWidth(0.3);
-            doc.line(divX2, yPos + 2, divX2, yPos + rowH - 2);
+            doc.line(divX2, yPos + topPad2(p) - 1, divX2, yPos + rowH - 2);
 
             // Header tabla
             const tblX2 = CX + TBL_X2_REL;
-            const TBL_HDR_Y = yPos + 17;
+            const TBL_HDR_Y = yPos + topPad2(p) + 3;
             doc.setFont('helvetica', 'bold');
-            doc.setFontSize(7);
+            doc.setFontSize(8);
             doc.setTextColor(...TEAL);
             doc.text('OPCIONES', tblX2 + 1, TBL_HDR_Y);
             doc.text('PRECIO', tblX2 + TABLE_W2 - 1, TBL_HDR_Y, { align: 'right' });
@@ -1108,36 +1144,50 @@ async function generatePDF() {
                 doc.setFillColor(...WHITE);
                 doc.rect(tblX2, rowY, TABLE_W2, VAR_ROW2, 'F');
 
-                // Font size dinámico: achica hasta que la descripción entre en DESC_W2_COL
-                let descFs = 9.5, vLbl = v.desc || '-';
-                for (const fs of [9.5, 8.5, 7.5, 6.5]) {
+                // 1) El precio primero: define cuánto ancho le queda a la descripción
+                const priceTxt  = v.price === 0 ? 'Sin stock' : formatPrice(v.price);
+                const priceBold = v.price !== 0;
+                let priceFs = FS_LADDER[0], priceW = 0;
+                for (const fs of FS_LADDER) {
+                    doc.setFont('helvetica', priceBold ? 'bold' : 'normal');
+                    doc.setFontSize(fs);
+                    priceFs = fs; priceW = doc.getTextWidth(priceTxt);
+                    if (priceW <= PRICE_W2 - 1) break;
+                }
+
+                // 2) La descripción usa todo el ancho que el precio no ocupa
+                const descAvail = TABLE_W2 - 2 - priceW - COL_SEP2;
+                let descFs = FS_LADDER[0], vLbl = v.desc || '-';
+                for (const fs of FS_LADDER) {
                     doc.setFont('helvetica', 'normal');
                     doc.setFontSize(fs);
-                    const fit = doc.splitTextToSize(vLbl, DESC_W2_COL);
                     descFs = fs;
-                    if (fit.length < 2) break;
+                    if (doc.getTextWidth(vLbl) <= descAvail) break;
+                }
+                // Si ni en el cuerpo más chico entra, recortar para no pisar el precio
+                doc.setFont('helvetica', 'normal');
+                doc.setFontSize(descFs);
+                if (doc.getTextWidth(vLbl) > descAvail) {
+                    while (vLbl.length > 1 && doc.getTextWidth(vLbl + '…') > descAvail) {
+                        vLbl = vLbl.slice(0, -1);
+                    }
+                    vLbl = vLbl.trimEnd() + '…';
                 }
                 doc.setTextColor(...DARK);
-                doc.text(vLbl, tblX2 + 1, rowY + 4.8);
+                doc.text(vLbl, tblX2 + 1, rowY + 5.4);
 
-                if (v.price === 0) {
-                    doc.setFont('helvetica', 'normal');
-                    doc.setFontSize(descFs);
-                    doc.setTextColor(...GRAY);
-                    doc.text('Sin stock', tblX2 + TABLE_W2 - 1, rowY + 4.8, { align: 'right' });
-                } else {
-                    doc.setFont('helvetica', 'bold');
-                    doc.setFontSize(descFs);
-                    doc.setTextColor(...DARK);
-                    doc.text(formatPrice(v.price), tblX2 + TABLE_W2 - 1, rowY + 4.8, { align: 'right' });
-                }
+                doc.setFont('helvetica', priceBold ? 'bold' : 'normal');
+                doc.setFontSize(priceFs);
+                doc.setTextColor(...(priceBold ? DARK : GRAY));
+                doc.text(priceTxt, tblX2 + TABLE_W2 - 1, rowY + 5.4, { align: 'right' });
             });
 
-            // Badge IVA diferencial — debajo de imagen, centrado en columna izquierda
+            // Badge IVA diferencial — superpuesto abajo a la izquierda de la imagen
+            // (el espacio bajo la imagen ahora lo ocupa el logo de marca)
             if (p.iva && p.iva !== 21) {
-                const badgeH = 5, badgeW = 20;
-                const badgeX = CX + (LEFT_W2 - badgeW) / 2;
-                const badgeY = imgY2 + IMG2 + 2;
+                const badgeH = 5, badgeW = 17;
+                const badgeX = imgX2 + 0.8;
+                const badgeY = imgY2 + IMG2 - badgeH - 0.8;
                 doc.setFillColor(254, 240, 138);
                 doc.setDrawColor(234, 179, 8);
                 doc.setLineWidth(0.2);
@@ -1227,7 +1277,7 @@ async function generatePDF() {
             doc.setFont('helvetica', 'normal');
             doc.setFontSize(13);
             doc.setTextColor(156, 163, 175);
-            doc.text('Lista 118  •  Actualizada: 01/07/2026', PW / 2, centerY + 63, { align: 'center' });
+            doc.text(LIST_INFO, PW / 2, centerY + 63, { align: 'center' });
 
             // ── Contacto al pie ──
             doc.setFillColor(12, 18, 28);
