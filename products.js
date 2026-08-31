@@ -476,8 +476,8 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "imprimador",
     "image": "imagenes-productos/producto-34.jpg",
     "variants": [
-      { "code": "PTAIM0001", "desc": "250 ML", "price": 29954 },
-      { "code": "PTAIM0002", "desc": "1 Lts", "price": 12370 },
+      { "code": "PTAIM0001", "desc": "250 ML", "price": 12370 },
+      { "code": "PTAIM0002", "desc": "1 Lts", "price": 29954 },
       { "code": "PTAIM0003", "desc": "4 Lts", "price": 114644 },
     ]
   },
