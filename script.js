@@ -1314,7 +1314,7 @@ async function generatePDF() {
                 } catch { clearTimeout(t); resolve(null); }
             };
             img.onerror = () => { clearTimeout(t); resolve(null); };
-            img.src = 'banners/Ofertas-Catalogo.png';
+            img.src = 'banners/Ofertas-Catalogo-2.png';
         });
         if (offersImgData) doc.addImage(offersImgData, 'JPEG', 0, HEADER_H, W, H - HEADER_H - FOOTER_H);
 
