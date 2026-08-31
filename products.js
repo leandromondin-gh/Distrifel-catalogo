@@ -130,9 +130,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de gas aprobado no extensibles x 1/2\"",
     "image": "imagenes-productos/flexible-gas-aprobado.webp",
     "variants": [
-      { "code": "11004.0", "desc": "30 cm", "price": 10322 },
-      { "code": "11005.0", "desc": "45 cm", "price": 11986 },
-      { "code": "11006.0", "desc": "60 cm", "price": 12985 },
+      { "code": "11004.0", "desc": "30 cm", "price": 9831 },
+      { "code": "11005.0", "desc": "45 cm", "price": 11416 },
+      { "code": "11006.0", "desc": "60 cm", "price": 12367 },
     ]
   },
   {
@@ -144,9 +144,9 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "flexible de gas aprobado no extensibles x 3/4\"",
     "image": "imagenes-productos/flexible-gas-aprobado.webp",
     "variants": [
-      { "code": "11007.0", "desc": "30 cm", "price": 13562 },
-      { "code": "11008.0", "desc": "45 cm", "price": 15317 },
-      { "code": "11009.0", "desc": "60 cm", "price": 16149 },
+      { "code": "11007.0", "desc": "30 cm", "price": 13001 },
+      { "code": "11008.0", "desc": "45 cm", "price": 14587 },
+      { "code": "11009.0", "desc": "60 cm", "price": 15380 },
     ]
   },
   {
@@ -464,7 +464,7 @@ window.DISTRIFEL_PRODUCTS = [
     "image": "imagenes-productos/producto-33.jpg",
     "variants": [
       { "code": "PTANT0014", "desc": "0,05 cm x 10 Mts", "price": 11766 },
-      { "code": "PTANT0015", "desc": "0,10 cm x 10 Mts", "price": 419859 },
+      { "code": "PTANT0015", "desc": "0,10 cm x 10 Mts", "price": 23531 },
     ]
   },
   {
