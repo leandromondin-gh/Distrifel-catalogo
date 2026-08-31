@@ -1807,10 +1807,10 @@ window.DISTRIFEL_PRODUCTS = [
     "searchName": "virolas de aluminio ( x 100)",
     "image": "imagenes-productos/producto-127.jpg",
     "variants": [
-      { "code": "VA18", "desc": "1/8", "price": 85 },
-      { "code": "VA516", "desc": "5/16", "price": 85 },
-      { "code": "VA38", "desc": "3/8", "price": 94 },
-      { "code": "VA12", "desc": "1/2", "price": 151 },
+      { "code": "VA18", "desc": "1/8", "price": 8500 },
+      { "code": "VA516", "desc": "5/16", "price": 8500 },
+      { "code": "VA38", "desc": "3/8", "price": 9400 },
+      { "code": "VA12", "desc": "1/2", "price": 15100 },
     ]
   },
   {
