@@ -1,5 +1,5 @@
-// v5: bump cache — baja de ofertas Canplast y Smartfix
-const CACHE_NAME = 'distrifel-v5';
+// v6: bump cache — precios lista 120
+const CACHE_NAME = 'distrifel-v6';
 const ASSETS = [
     './',
     './index.html',
