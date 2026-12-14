@@ -1,5 +1,5 @@
-// v6: bump cache — precios lista 120
-const CACHE_NAME = 'distrifel-v6';
+// v7: bump cache — precios lista 121
+const CACHE_NAME = 'distrifel-v7';
 const ASSETS = [
     './',
     './index.html',

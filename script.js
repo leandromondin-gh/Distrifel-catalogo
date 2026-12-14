@@ -61,8 +61,8 @@ function initDownloads() {
 // Número de lista y fecha de vigencia. Al actualizar precios, cambiar acá:
 // se usa en el header de cada página del PDF y en la portada.
 // El pie de la web tiene su propia copia en index.html (.footer-list).
-const LIST_NUMBER = 120;
-const LIST_DATE   = '03/09/2026';
+const LIST_NUMBER = 121;
+const LIST_DATE   = '14/12/2026';
 const LIST_INFO   = `Lista ${LIST_NUMBER}  •  Actualizada: ${LIST_DATE}`;
 
 function drawImgToCanvas(img, contain, targetW, targetH) {
